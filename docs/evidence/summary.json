@@ -1,0 +1,1323 @@
+{
+  "version": "1.2.0",
+  "sha256": "77fd16364cd40786c4fe56b0dbf953bc7d26218066a99a73369fecaf63e654a4",
+  "edge": "Edg/159.0.4402.55",
+  "checks": 38,
+  "scrollChecks": [
+    {
+      "turns": 320,
+      "stops": 6,
+      "maxDriftPx": 0,
+      "maxControls": 3
+    },
+    {
+      "turns": 1000,
+      "stops": 6,
+      "maxDriftPx": 0,
+      "maxControls": 5
+    }
+  ],
+  "search": [
+    {
+      "query": {
+        "q": "碧螺春"
+      },
+      "results": 1,
+      "original": 1.2,
+      "now": 1.1,
+      "roundTrip": 10.8
+    },
+    {
+      "query": {
+        "q": "资料 00037",
+        "mode": "exact"
+      },
+      "results": 1,
+      "original": 233.3,
+      "now": 22.6,
+      "roundTrip": 30.4
+    },
+    {
+      "query": {
+        "q": "平衡二叉树 复杂度"
+      },
+      "results": 500,
+      "original": 274.1,
+      "now": 75.7,
+      "roundTrip": 84.5
+    },
+    {
+      "query": {
+        "q": "navigtion",
+        "mode": "fuzzy"
+      },
+      "results": 1,
+      "original": 3.3,
+      "now": 1.3,
+      "roundTrip": 10.9
+    },
+    {
+      "query": {
+        "q": "item-100111"
+      },
+      "results": 1,
+      "original": 66.3,
+      "now": 20.7,
+      "roundTrip": 28
+    },
+    {
+      "query": {
+        "q": "操作系统"
+      },
+      "results": 2000,
+      "original": 1000.5,
+      "now": 65.6,
+      "roundTrip": 75.2
+    },
+    {
+      "query": {
+        "q": "笔记"
+      },
+      "results": 10001,
+      "original": 4597,
+      "now": 245.1,
+      "roundTrip": 256
+    },
+    {
+      "query": {
+        "q": "",
+        "filters": {
+          "model": "测试样本",
+          "star": true
+        }
+      },
+      "results": 358,
+      "original": 312.3,
+      "now": 1.4,
+      "roundTrip": 18.7
+    },
+    {
+      "query": {
+        "q": "",
+        "filters": {
+          "area": "title"
+        }
+      },
+      "results": 10009,
+      "original": 406.8,
+      "now": 2.7,
+      "roundTrip": 13
+    },
+    {
+      "query": {
+        "q": "二叉树",
+        "filters": {
+          "tag": "重点"
+        }
+      },
+      "results": 250,
+      "original": 202.2,
+      "now": 32.2,
+      "roundTrip": 42.6
+    }
+  ],
+  "bulk": {
+    "previous": {
+      "previewMs": 27439,
+      "heapMiB": 6.33,
+      "nodes": 10188,
+      "missing": 7508,
+      "entries": 2501,
+      "downloadMs": 362,
+      "bytes": 952805,
+      "verifiedIDs": 2500
+    },
+    "now": {
+      "previewMs": 578,
+      "heapMiB": 1.64,
+      "nodes": 180,
+      "missing": 7508,
+      "entries": 2501,
+      "downloadMs": 3183,
+      "bytes": 952805,
+      "verifiedIDs": 2500
+    }
+  },
+  "soaks": {
+    "soak-45m": {
+      "cycles": 540,
+      "s": 2707.453,
+      "release": false,
+      "startHeap": 2.531,
+      "endHeap": 2.899,
+      "drift": 0.189,
+      "nodes": [
+        1178,
+        1178
+      ],
+      "listeners": [
+        130,
+        130
+      ],
+      "detached": [],
+      "progressChecks": 0,
+      "searchChecks": 0
+    },
+    "soak-90m-restart": {
+      "cycles": 900,
+      "s": 5412.488,
+      "release": false,
+      "startHeap": 2.71,
+      "endHeap": 3.101,
+      "drift": 0.19,
+      "nodes": [
+        1178,
+        1178
+      ],
+      "listeners": [
+        143,
+        143
+      ],
+      "detached": [
+        0,
+        0,
+        0
+      ],
+      "progressChecks": 0,
+      "searchChecks": 0
+    },
+    "soak-30m-release": {
+      "cycles": 600,
+      "s": 1808.718,
+      "release": true,
+      "startHeap": 3.894,
+      "endHeap": 4.318,
+      "drift": 0.236,
+      "nodes": [
+        1316,
+        1316
+      ],
+      "listeners": [
+        198,
+        198
+      ],
+      "detached": [
+        0,
+        0,
+        0
+      ],
+      "progressChecks": 0,
+      "searchChecks": 150
+    },
+    "soak-release-progress": {
+      "cycles": 300,
+      "s": 907.614,
+      "release": true,
+      "startHeap": 3.376,
+      "endHeap": 3.752,
+      "drift": 0.231,
+      "nodes": [
+        1338,
+        1316
+      ],
+      "listeners": [
+        198,
+        198
+      ],
+      "detached": [
+        0,
+        0,
+        0
+      ],
+      "progressChecks": 60,
+      "searchChecks": 0
+    }
+  },
+  "memory": {
+    "native": {
+      "active": {
+        "pagePrivateMiB": 58.71,
+        "pageWorkingSetMiB": 99.42,
+        "pageJSHeapMiB": 0.53,
+        "totalMiB": 462.1
+      },
+      "idle": {
+        "pagePrivateMiB": 59.38,
+        "pageWorkingSetMiB": 101.04,
+        "pageJSHeapMiB": 0.53,
+        "totalMiB": 303.64
+      },
+      "afterGC": {
+        "pagePrivateMiB": 59.45,
+        "pageWorkingSetMiB": 101.13,
+        "pageJSHeapMiB": 0.53,
+        "totalMiB": 303.65
+      },
+      "asleep": 3,
+      "cpuPct": 0.06
+    },
+    "basic": {
+      "active": {
+        "pagePrivateMiB": 63.72,
+        "pageWorkingSetMiB": 109.63,
+        "pageJSHeapMiB": 1.82,
+        "totalMiB": 520.68
+      },
+      "idle": {
+        "pagePrivateMiB": 61.24,
+        "pageWorkingSetMiB": 109.21,
+        "pageJSHeapMiB": 1.4,
+        "totalMiB": 284.68
+      },
+      "afterGC": {
+        "pagePrivateMiB": 61.3,
+        "pageWorkingSetMiB": 109.73,
+        "pageJSHeapMiB": 1.38,
+        "totalMiB": 284.68
+      },
+      "asleep": 3,
+      "cpuPct": 0.06
+    },
+    "performance": {
+      "active": {
+        "pagePrivateMiB": 64.48,
+        "pageWorkingSetMiB": 110.89,
+        "pageJSHeapMiB": 1.91,
+        "totalMiB": 516.62
+      },
+      "idle": {
+        "pagePrivateMiB": 62.37,
+        "pageWorkingSetMiB": 111.21,
+        "pageJSHeapMiB": 1.46,
+        "totalMiB": 289.07
+      },
+      "afterGC": {
+        "pagePrivateMiB": 62.37,
+        "pageWorkingSetMiB": 111.25,
+        "pageJSHeapMiB": 1.44,
+        "totalMiB": 289.14
+      },
+      "asleep": 3,
+      "cpuPct": 0.06
+    },
+    "common": {
+      "active": {
+        "pagePrivateMiB": 97.54,
+        "pageWorkingSetMiB": 148.63,
+        "pageJSHeapMiB": 3.3,
+        "totalMiB": 563.98
+      },
+      "idle": {
+        "pagePrivateMiB": 86.84,
+        "pageWorkingSetMiB": 139.75,
+        "pageJSHeapMiB": 2.16,
+        "totalMiB": 313.63
+      },
+      "afterGC": {
+        "pagePrivateMiB": 86.97,
+        "pageWorkingSetMiB": 139.89,
+        "pageJSHeapMiB": 2.14,
+        "totalMiB": 313.76
+      },
+      "asleep": 3,
+      "cpuPct": 0.07
+    },
+    "previous": {
+      "active": {
+        "pagePrivateMiB": 100.75,
+        "pageWorkingSetMiB": 152.16,
+        "pageJSHeapMiB": 3.05,
+        "totalMiB": 569.68
+      },
+      "idle": {
+        "pagePrivateMiB": 87.77,
+        "pageWorkingSetMiB": 141.28,
+        "pageJSHeapMiB": 2.06,
+        "totalMiB": 333.75
+      },
+      "afterGC": {
+        "pagePrivateMiB": 87.9,
+        "pageWorkingSetMiB": 141.44,
+        "pageJSHeapMiB": 2.04,
+        "totalMiB": 333.89
+      },
+      "asleep": 3,
+      "cpuPct": 0.08
+    }
+  },
+  "public": {
+    "native": {
+      "scroll": {
+        "fps": 70.24,
+        "p95": 22,
+        "long": 0,
+        "blocking": 0,
+        "layoutMs": 0,
+        "cpuPct": 7.75,
+        "taskMs": 1553.17
+      },
+      "resize": {
+        "fps": 19.8,
+        "p95": 66.6,
+        "long": 16,
+        "blocking": 131,
+        "layoutMs": 139.8,
+        "cpuPct": 5.68,
+        "taskMs": 1172.02
+      }
+    },
+    "basic": {
+      "scroll": {
+        "fps": 72.26,
+        "p95": 22.2,
+        "long": 0,
+        "blocking": 0,
+        "layoutMs": 0,
+        "cpuPct": 7.5,
+        "taskMs": 1519.63
+      },
+      "resize": {
+        "fps": 19.32,
+        "p95": 66.9,
+        "long": 16,
+        "blocking": 152,
+        "layoutMs": 142.96,
+        "cpuPct": 5.53,
+        "taskMs": 1192.23
+      }
+    },
+    "performance": {
+      "scroll": {
+        "fps": 82.29,
+        "p95": 22.7,
+        "long": 0,
+        "blocking": 0,
+        "layoutMs": 55.17,
+        "cpuPct": 7.45,
+        "taskMs": 1256.01
+      },
+      "resize": {
+        "fps": 90.02,
+        "p95": 16.7,
+        "long": 0,
+        "blocking": 0,
+        "layoutMs": 48.78,
+        "cpuPct": 6.34,
+        "taskMs": 252.48
+      }
+    },
+    "common": {
+      "scroll": {
+        "fps": 96,
+        "p95": 22.3,
+        "long": 0,
+        "blocking": 0,
+        "layoutMs": 56.6,
+        "cpuPct": 6.07,
+        "taskMs": 986.21
+      },
+      "resize": {
+        "fps": 110.11,
+        "p95": 16.7,
+        "long": 0,
+        "blocking": 0,
+        "layoutMs": 46.36,
+        "cpuPct": 7.11,
+        "taskMs": 210.63
+      }
+    }
+  },
+  "bench": {
+    "native": {
+      "loadedMs": 509.96,
+      "domReadyMs": 331.3,
+      "initTaskMs": 537.38,
+      "initialLong": 0,
+      "initialTbtMs": 0,
+      "fcpMs": 664,
+      "tagged": 0,
+      "domElements": 29316,
+      "nodes": 54211,
+      "jsEventListeners": 4,
+      "heapMiB": 0.615,
+      "workerHeapMiB": 0,
+      "summedHeapMiB": 0.615,
+      "reading": {
+        "fps": 135.07,
+        "frameP95": 11.1,
+        "latencyP50": 5.6,
+        "latencyP95": 9.7,
+        "syncP95": 0.2,
+        "styleMs": 0,
+        "layoutMs": 0,
+        "scriptMs": 0.76,
+        "taskMs": 108.86,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 4.972
+      },
+      "scroll": {
+        "fps": 166.16,
+        "frameP95": 11,
+        "latencyP50": 5.7,
+        "latencyP95": 10.1,
+        "syncP95": 0.2,
+        "styleMs": 0,
+        "layoutMs": 0,
+        "scriptMs": 0.64,
+        "taskMs": 367.6,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 3.964
+      },
+      "input": {
+        "fps": 88.62,
+        "frameP95": 16.6,
+        "latencyP50": 11,
+        "latencyP95": 14.5,
+        "syncP95": 3.4,
+        "styleMs": 4.52,
+        "layoutMs": 193.57,
+        "scriptMs": 0.95,
+        "taskMs": 1138.14,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.56
+      },
+      "resize": {
+        "fps": 7.77,
+        "frameP95": 172.2,
+        "latencyP50": 127.2,
+        "latencyP95": 176.7,
+        "syncP95": 0.1,
+        "styleMs": 3.36,
+        "layoutMs": 2701.13,
+        "scriptMs": 21.46,
+        "taskMs": 4245.12,
+        "long": 33,
+        "blockingMs": 2513,
+        "cpuMachinePct": 5.94
+      },
+      "stream": {
+        "fps": 91,
+        "frameP95": 16.7,
+        "latencyP50": 10.8,
+        "latencyP95": 14,
+        "syncP95": 0.3,
+        "styleMs": 0.43,
+        "layoutMs": 160.3,
+        "scriptMs": 0.43,
+        "taskMs": 985.59,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.278
+      },
+      "transitionMs": 46.5,
+      "trustedInput": {
+        "mutationP95": 3.3,
+        "nextFrameP50": 2.5,
+        "nextFrameP95": 3.7
+      },
+      "idleCpu": 0.027
+    },
+    "basic": {
+      "loadedMs": 497.08,
+      "domReadyMs": 268.1,
+      "initTaskMs": 544.1,
+      "initialLong": 0,
+      "initialTbtMs": 0,
+      "fcpMs": 564,
+      "tagged": 0,
+      "domElements": 29317,
+      "nodes": 54234,
+      "jsEventListeners": 84,
+      "heapMiB": 1.662,
+      "workerHeapMiB": 0.597,
+      "summedHeapMiB": 2.259,
+      "reading": {
+        "fps": 149.05,
+        "frameP95": 6,
+        "latencyP50": 5.5,
+        "latencyP95": 6.7,
+        "syncP95": 0.2,
+        "styleMs": 4.22,
+        "layoutMs": 0,
+        "scriptMs": 14.4,
+        "taskMs": 123.68,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 4.421
+      },
+      "scroll": {
+        "fps": 167.43,
+        "frameP95": 9.1,
+        "latencyP50": 5.6,
+        "latencyP95": 8.1,
+        "syncP95": 0.2,
+        "styleMs": 5.32,
+        "layoutMs": 0,
+        "scriptMs": 14.95,
+        "taskMs": 472.5,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.324
+      },
+      "input": {
+        "fps": 81.08,
+        "frameP95": 16.8,
+        "latencyP50": 12.1,
+        "latencyP95": 15.2,
+        "syncP95": 3.7,
+        "styleMs": 8.19,
+        "layoutMs": 198.84,
+        "scriptMs": 12.39,
+        "taskMs": 1226.15,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.279
+      },
+      "resize": {
+        "fps": 8.02,
+        "frameP95": 161,
+        "latencyP50": 118.4,
+        "latencyP95": 164.3,
+        "syncP95": 0.1,
+        "styleMs": 3.47,
+        "layoutMs": 2588.25,
+        "scriptMs": 22.58,
+        "taskMs": 4122.21,
+        "long": 33,
+        "blockingMs": 2388,
+        "cpuMachinePct": 6.395
+      },
+      "stream": {
+        "fps": 77.15,
+        "frameP95": 17.1,
+        "latencyP50": 12.4,
+        "latencyP95": 18.3,
+        "syncP95": 0.5,
+        "styleMs": 0.51,
+        "layoutMs": 188.8,
+        "scriptMs": 7.79,
+        "taskMs": 1154.42,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.164
+      },
+      "transitionMs": 127,
+      "trustedInput": {
+        "mutationP95": 3.9,
+        "nextFrameP50": 2.5,
+        "nextFrameP95": 4.6
+      },
+      "idleCpu": 0.223
+    },
+    "performance": {
+      "loadedMs": 501.15,
+      "domReadyMs": 296.4,
+      "initTaskMs": 616.99,
+      "initialLong": 0,
+      "initialTbtMs": 0,
+      "fcpMs": 504,
+      "tagged": 319,
+      "domElements": 29317,
+      "nodes": 54234,
+      "jsEventListeners": 96,
+      "heapMiB": 1.763,
+      "workerHeapMiB": 0.597,
+      "summedHeapMiB": 2.36,
+      "reading": {
+        "fps": 172.91,
+        "frameP95": 5.7,
+        "latencyP50": 5.6,
+        "latencyP95": 6,
+        "syncP95": 0.2,
+        "styleMs": 3.63,
+        "layoutMs": 0,
+        "scriptMs": 8.6,
+        "taskMs": 78.95,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 3.744
+      },
+      "scroll": {
+        "fps": 177.07,
+        "frameP95": 5.7,
+        "latencyP50": 5.6,
+        "latencyP95": 7.3,
+        "syncP95": 0.3,
+        "styleMs": 5.79,
+        "layoutMs": 0,
+        "scriptMs": 12.68,
+        "taskMs": 499.96,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.581
+      },
+      "input": {
+        "fps": 162.18,
+        "frameP95": 11.1,
+        "latencyP50": 5.9,
+        "latencyP95": 8.5,
+        "syncP95": 3.2,
+        "styleMs": 8.35,
+        "layoutMs": 158.69,
+        "scriptMs": 12.27,
+        "taskMs": 589.07,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.654
+      },
+      "resize": {
+        "fps": 37.41,
+        "frameP95": 38.8,
+        "latencyP50": 21.9,
+        "latencyP95": 34.6,
+        "syncP95": 0.1,
+        "styleMs": 7.85,
+        "layoutMs": 473.44,
+        "scriptMs": 8.42,
+        "taskMs": 879.62,
+        "long": 1,
+        "blockingMs": 105,
+        "cpuMachinePct": 5.708
+      },
+      "stream": {
+        "fps": 119.4,
+        "frameP95": 11.2,
+        "latencyP50": 5.8,
+        "latencyP95": 10.7,
+        "syncP95": 0.4,
+        "styleMs": 3.65,
+        "layoutMs": 280.1,
+        "scriptMs": 12.6,
+        "taskMs": 737.71,
+        "long": 1,
+        "blockingMs": 118,
+        "cpuMachinePct": 7.684
+      },
+      "transitionMs": 153,
+      "trustedInput": {
+        "mutationP95": 3.3,
+        "nextFrameP50": 2.7,
+        "nextFrameP95": 4.3
+      },
+      "idleCpu": 0.185
+    },
+    "common": {
+      "loadedMs": 558.2,
+      "domReadyMs": 344.5,
+      "initTaskMs": 1355.53,
+      "initialLong": 0,
+      "initialTbtMs": 0,
+      "fcpMs": 552,
+      "tagged": 319,
+      "domElements": 29959,
+      "nodes": 56225,
+      "jsEventListeners": 162,
+      "heapMiB": 2.504,
+      "workerHeapMiB": 0.797,
+      "summedHeapMiB": 3.301,
+      "reading": {
+        "fps": 125.65,
+        "frameP95": 16.5,
+        "latencyP50": 5.9,
+        "latencyP95": 13.7,
+        "syncP95": 0.3,
+        "styleMs": 4.79,
+        "layoutMs": 0,
+        "scriptMs": 13.4,
+        "taskMs": 153.42,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 4.933
+      },
+      "scroll": {
+        "fps": 143.97,
+        "frameP95": 11.8,
+        "latencyP50": 5.6,
+        "latencyP95": 11.7,
+        "syncP95": 0.2,
+        "styleMs": 7.4,
+        "layoutMs": 2.3,
+        "scriptMs": 15.74,
+        "taskMs": 552.92,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.758
+      },
+      "input": {
+        "fps": 128.55,
+        "frameP95": 11.3,
+        "latencyP50": 7.3,
+        "latencyP95": 9.5,
+        "syncP95": 3.5,
+        "styleMs": 9.71,
+        "layoutMs": 188.71,
+        "scriptMs": 18.75,
+        "taskMs": 748.68,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 7.669
+      },
+      "resize": {
+        "fps": 33.11,
+        "frameP95": 38.9,
+        "latencyP50": 24.7,
+        "latencyP95": 39.9,
+        "syncP95": 0.1,
+        "styleMs": 12.83,
+        "layoutMs": 499.31,
+        "scriptMs": 12.3,
+        "taskMs": 993.81,
+        "long": 1,
+        "blockingMs": 104,
+        "cpuMachinePct": 6.291
+      },
+      "stream": {
+        "fps": 93.64,
+        "frameP95": 16.7,
+        "latencyP50": 7.9,
+        "latencyP95": 15.8,
+        "syncP95": 0.4,
+        "styleMs": 9.65,
+        "layoutMs": 268.43,
+        "scriptMs": 9.5,
+        "taskMs": 865.43,
+        "long": 1,
+        "blockingMs": 109,
+        "cpuMachinePct": 6.625
+      },
+      "transitionMs": 154.7,
+      "trustedInput": {
+        "mutationP95": 3.9,
+        "nextFrameP50": 3,
+        "nextFrameP95": 4.4
+      },
+      "idleCpu": 0.164,
+      "indexReadyMs": 4072.33,
+      "scrollHeightChange": 0,
+      "afterSweepControls": 1
+    },
+    "previous": {
+      "loadedMs": 856.96,
+      "domReadyMs": 588.7,
+      "initTaskMs": 1379.63,
+      "initialLong": 1,
+      "initialTbtMs": 14,
+      "fcpMs": 616,
+      "tagged": 319,
+      "domElements": 29321,
+      "nodes": 55609,
+      "jsEventListeners": 146,
+      "heapMiB": 2.358,
+      "workerHeapMiB": 0.832,
+      "summedHeapMiB": 3.184,
+      "reading": {
+        "fps": 135.09,
+        "frameP95": 11.3,
+        "latencyP50": 6.2,
+        "latencyP95": 13.2,
+        "syncP95": 0.1,
+        "styleMs": 7.63,
+        "layoutMs": 36.64,
+        "scriptMs": 10.97,
+        "taskMs": 335.54,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.117
+      },
+      "scroll": {
+        "fps": 88.52,
+        "frameP95": 17.4,
+        "latencyP50": 10.5,
+        "latencyP95": 18.5,
+        "syncP95": 0.1,
+        "styleMs": 40.94,
+        "layoutMs": 309.53,
+        "scriptMs": 49.11,
+        "taskMs": 1342.71,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.743
+      },
+      "input": {
+        "fps": 111.81,
+        "frameP95": 11.3,
+        "latencyP50": 8.4,
+        "latencyP95": 10.8,
+        "syncP95": 3.5,
+        "styleMs": 9.02,
+        "layoutMs": 196.15,
+        "scriptMs": 11.44,
+        "taskMs": 865.24,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 7.32
+      },
+      "resize": {
+        "fps": 41.74,
+        "frameP95": 33.2,
+        "latencyP50": 23.1,
+        "latencyP95": 31.8,
+        "syncP95": 0.1,
+        "styleMs": 2.65,
+        "layoutMs": 357.9,
+        "scriptMs": 3.92,
+        "taskMs": 797.55,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.632
+      },
+      "stream": {
+        "fps": 117.4,
+        "frameP95": 16.6,
+        "latencyP50": 7.6,
+        "latencyP95": 12.8,
+        "syncP95": 0.5,
+        "styleMs": 0.61,
+        "layoutMs": 174.58,
+        "scriptMs": 7.68,
+        "taskMs": 758.39,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.373
+      },
+      "transitionMs": 190.2,
+      "trustedInput": {
+        "mutationP95": 4.2,
+        "nextFrameP50": 3.2,
+        "nextFrameP95": 4.9
+      },
+      "idleCpu": 0.206,
+      "indexReadyMs": 3747.35,
+      "scrollHeightChange": 6464,
+      "afterSweepControls": 149
+    },
+    "powerkit": {
+      "loadedMs": 771.8,
+      "domReadyMs": 345.5,
+      "initTaskMs": 1279.19,
+      "initialLong": 3,
+      "initialTbtMs": 299,
+      "fcpMs": 616,
+      "tagged": 0,
+      "domElements": 29327,
+      "nodes": 54239,
+      "jsEventListeners": 373,
+      "heapMiB": 7.48,
+      "workerHeapMiB": 0.954,
+      "summedHeapMiB": 8.434,
+      "reading": {
+        "fps": 163.71,
+        "frameP95": 11,
+        "latencyP50": 5.6,
+        "latencyP95": 9.8,
+        "syncP95": 0.2,
+        "styleMs": 0,
+        "layoutMs": 0,
+        "scriptMs": 0.51,
+        "taskMs": 82.63,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 4.215
+      },
+      "scroll": {
+        "fps": 148.99,
+        "frameP95": 11.2,
+        "latencyP50": 5.8,
+        "latencyP95": 10.9,
+        "syncP95": 0.2,
+        "styleMs": 0,
+        "layoutMs": 0,
+        "scriptMs": 0.65,
+        "taskMs": 418.38,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.354
+      },
+      "input": {
+        "fps": 76.92,
+        "frameP95": 16.8,
+        "latencyP50": 12.6,
+        "latencyP95": 16.3,
+        "syncP95": 3.5,
+        "styleMs": 7.99,
+        "layoutMs": 207.88,
+        "scriptMs": 7.04,
+        "taskMs": 1278.97,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.309
+      },
+      "resize": {
+        "fps": 8.24,
+        "frameP95": 166.6,
+        "latencyP50": 113,
+        "latencyP95": 174,
+        "syncP95": 0.1,
+        "styleMs": 3.62,
+        "layoutMs": 2490.25,
+        "scriptMs": 23.69,
+        "taskMs": 4009.73,
+        "long": 33,
+        "blockingMs": 2267,
+        "cpuMachinePct": 6.15
+      },
+      "stream": {
+        "fps": 84.83,
+        "frameP95": 16.8,
+        "latencyP50": 11.6,
+        "latencyP95": 14,
+        "syncP95": 0.3,
+        "styleMs": 0.52,
+        "layoutMs": 174.1,
+        "scriptMs": 25.17,
+        "taskMs": 1059.49,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.949
+      },
+      "transitionMs": 55.9,
+      "trustedInput": {
+        "mutationP95": 3.5,
+        "nextFrameP50": 2.8,
+        "nextFrameP95": 4
+      },
+      "idleCpu": 0.172
+    }
+  },
+  "earlyScroll": {
+    "320": {
+      "native": {
+        "paintMs": 464,
+        "domMs": 255.7,
+        "delayMs": 4.4,
+        "startMs": 569.8,
+        "fps": 148.69,
+        "p95": 16.6,
+        "longest": 37.2,
+        "over50": 0,
+        "blockedMs": 0,
+        "maxTurnShift": 0,
+        "maxOffsetPx": 0,
+        "maxExtentDelta": 0
+      },
+      "previous": {
+        "paintMs": 848,
+        "domMs": 249.9,
+        "delayMs": 10.6,
+        "startMs": 957.7,
+        "fps": 103.63,
+        "p95": 27.7,
+        "longest": 38.7,
+        "over50": 0,
+        "blockedMs": 0,
+        "maxTurnShift": 0,
+        "maxOffsetPx": 0,
+        "maxExtentDelta": 0
+      },
+      "common": {
+        "paintMs": 644,
+        "domMs": 253.3,
+        "delayMs": 16.3,
+        "startMs": 745.7,
+        "fps": 125.39,
+        "p95": 19.1,
+        "longest": 29.3,
+        "over50": 0,
+        "blockedMs": 0,
+        "maxTurnShift": 0,
+        "maxOffsetPx": 0.25,
+        "maxExtentDelta": 1111
+      }
+    },
+    "1000": {
+      "native": {
+        "paintMs": 1036,
+        "domMs": 708.6,
+        "delayMs": 11.1,
+        "startMs": 1147.1,
+        "fps": 148.21,
+        "p95": 11.6,
+        "longest": 66.6,
+        "over50": 1,
+        "blockedMs": 16.6,
+        "maxTurnShift": 0,
+        "maxOffsetPx": 0,
+        "maxExtentDelta": 0
+      },
+      "previous": {
+        "paintMs": 1996,
+        "domMs": 697.2,
+        "delayMs": 16.7,
+        "startMs": 2132.9,
+        "fps": 41.8,
+        "p95": 33.3,
+        "longest": 142.8,
+        "over50": 1,
+        "blockedMs": 92.8,
+        "maxTurnShift": 0,
+        "maxOffsetPx": 0,
+        "maxExtentDelta": 54
+      },
+      "common": {
+        "paintMs": 1072,
+        "domMs": 924.1,
+        "delayMs": 158.8,
+        "startMs": 1320.2,
+        "fps": 99.83,
+        "p95": 11.8,
+        "longest": 44.8,
+        "over50": 0,
+        "blockedMs": 0,
+        "maxTurnShift": 0,
+        "maxOffsetPx": 0.34,
+        "maxExtentDelta": 7461
+      }
+    }
+  },
+  "dense": {
+    "native": {
+      "loadedMs": 872.53,
+      "fcpMs": 972,
+      "scrollHeightChange": 0,
+      "summedHeapMiB": 0.63,
+      "nodes": 167773,
+      "afterSweepControls": 0,
+      "transitionMs": 123.5,
+      "inputP95": 10.8,
+      "reading": {
+        "fps": 130.99,
+        "frameP95": 16.6,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 3.582,
+        "gapsOver25": 1
+      },
+      "scroll": {
+        "fps": 151.08,
+        "frameP95": 11.2,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.474,
+        "gapsOver25": 0
+      },
+      "resize": {
+        "fps": 2.57,
+        "frameP95": 533.3,
+        "long": 33,
+        "blockingMs": 11015,
+        "cpuMachinePct": 5.763,
+        "gapsOver25": 32
+      },
+      "stream": {
+        "fps": 30.28,
+        "frameP95": 44.4,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.448,
+        "gapsOver25": 89
+      }
+    },
+    "previous": {
+      "loadedMs": 1900.87,
+      "fcpMs": 1504,
+      "scrollHeightChange": 7247,
+      "summedHeapMiB": 3.967,
+      "nodes": 171881,
+      "afterSweepControls": 158,
+      "indexReadyMs": 15481.32,
+      "transitionMs": 453.1,
+      "inputP95": 8.9,
+      "reading": {
+        "fps": 76.37,
+        "frameP95": 44.6,
+        "long": 2,
+        "blockingMs": 15,
+        "cpuMachinePct": 7.012,
+        "gapsOver25": 20
+      },
+      "scroll": {
+        "fps": 29.88,
+        "frameP95": 55.6,
+        "long": 8,
+        "blockingMs": 71,
+        "cpuMachinePct": 6.355,
+        "gapsOver25": 82
+      },
+      "resize": {
+        "fps": 15.87,
+        "frameP95": 83.5,
+        "long": 33,
+        "blockingMs": 419,
+        "cpuMachinePct": 6.15,
+        "gapsOver25": 32
+      },
+      "stream": {
+        "fps": 44.39,
+        "frameP95": 28,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 5.94,
+        "gapsOver25": 31
+      }
+    },
+    "common": {
+      "loadedMs": 1184.94,
+      "fcpMs": 936,
+      "scrollHeightChange": 0,
+      "summedHeapMiB": 4.205,
+      "nodes": 173865,
+      "afterSweepControls": 3,
+      "indexReadyMs": 12842.77,
+      "transitionMs": 412.1,
+      "inputP95": 9.9,
+      "reading": {
+        "fps": 132.61,
+        "frameP95": 12.1,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 6.091,
+        "gapsOver25": 4
+      },
+      "scroll": {
+        "fps": 104.35,
+        "frameP95": 16.6,
+        "long": 0,
+        "blockingMs": 0,
+        "cpuMachinePct": 7.209,
+        "gapsOver25": 0
+      },
+      "resize": {
+        "fps": 10.71,
+        "frameP95": 105.6,
+        "long": 33,
+        "blockingMs": 1426,
+        "cpuMachinePct": 5.68,
+        "gapsOver25": 32
+      },
+      "stream": {
+        "fps": 38.39,
+        "frameP95": 30.3,
+        "long": 1,
+        "blockingMs": 348,
+        "cpuMachinePct": 5.735,
+        "gapsOver25": 20
+      }
+    }
+  },
+  "wheel": {
+    "native": {
+      "p95": 24.1,
+      "max": 421.9,
+      "maxDistanceError": 0,
+      "maxRangeChange": 0,
+      "missing": null,
+      "longTasks": 13,
+      "inputs": 1080
+    },
+    "previous": {
+      "p95": 142.8,
+      "max": 229.6,
+      "maxDistanceError": 12053,
+      "maxRangeChange": 5226,
+      "missing": 0,
+      "longTasks": 120,
+      "inputs": 1080
+    },
+    "previousWithSearch": {
+      "p95": 118.2,
+      "max": 161.6,
+      "maxDistanceError": 16463,
+      "maxRangeChange": 1724,
+      "missing": 0,
+      "longTasks": 75,
+      "inputs": 1080
+    },
+    "common": {
+      "p95": 32.5,
+      "max": 256.2,
+      "maxDistanceError": 0,
+      "maxRangeChange": 0,
+      "missing": 0,
+      "longTasks": 19,
+      "inputs": 1080
+    },
+    "commonWithSearch": {
+      "p95": 31.5,
+      "max": 196.7,
+      "maxDistanceError": 0,
+      "maxRangeChange": 0,
+      "missing": 0,
+      "longTasks": 1,
+      "inputs": 1080
+    }
+  },
+  "renderMode": {
+    "commonNative": {
+      "reading": {
+        "fps": 98.66,
+        "p95": 21.9
+      },
+      "scroll": {
+        "fps": 109.06,
+        "p95": 16.7
+      },
+      "resize": {
+        "fps": 7.44,
+        "p95": 183.5
+      },
+      "stream": {
+        "fps": 73.64,
+        "p95": 16.8
+      },
+      "switchMs": 161.6,
+      "continuousInputP95": 16.4,
+      "browserInputP95": 5.4
+    },
+    "common": {
+      "reading": {
+        "fps": 116.8,
+        "p95": 16.7
+      },
+      "scroll": {
+        "fps": 130.12,
+        "p95": 16.6
+      },
+      "resize": {
+        "fps": 33.1,
+        "p95": 39
+      },
+      "stream": {
+        "fps": 100.01,
+        "p95": 11.3
+      },
+      "switchMs": 138.6,
+      "continuousInputP95": 16.1,
+      "browserInputP95": 5.7
+    }
+  },
+  "examples": {
+    "sample-docx.docx": {
+      "bytes": 17680,
+      "sha256": "4ac6694a37ee50a86a00f804de283e4e2739acec3bd4d652b675ef788560a098"
+    },
+    "sample-html.html": {
+      "bytes": 10634,
+      "sha256": "92a0a2cb4fadf437f06f243714e41aeb9dfd71047d109ce15a8ebe9f25de1e1c"
+    },
+    "sample-pdf.pdf": {
+      "bytes": 211073,
+      "sha256": "b140f26d44df2fbcaa9db1ccff7a136591741baf12452b8d1480e934cd3a6d4b"
+    },
+    "print-stress.pdf": {
+      "bytes": 631158,
+      "sha256": "77792b1783759cbff357164c2712a2639367323730dba51b76e685baa76c8474"
+    },
+    "print-images.pdf": {
+      "bytes": 167149,
+      "sha256": "97153023c2358e79fc4acc33661a353038d713cf42fc62f1a333ac4568b06727"
+    }
+  }
+}

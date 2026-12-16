@@ -1,0 +1,273 @@
+{
+  "time": "2026-12-15T11:50:14.292Z",
+  "edge": "Edg/159.0.4402.55",
+  "generatedTitles": 10000,
+  "generatedBodies": 2500,
+  "stats": [
+    {
+      "total": 10009,
+      "indexed": 1,
+      "messages": 8,
+      "tags": [],
+      "models": [
+        "本地测试模型"
+      ],
+      "attachments": []
+    },
+    {
+      "total": 10009,
+      "indexed": 2501,
+      "messages": 5008,
+      "tags": [
+        "重点",
+        "预习"
+      ],
+      "models": [
+        "本地测试模型",
+        "测试样本"
+      ],
+      "attachments": []
+    }
+  ],
+  "elapsed": {
+    "titleImportMs": 13236,
+    "bodyImportMs": 20540,
+    "totalMs": 56375
+  },
+  "queries": [
+    {
+      "params": {
+        "q": "碧螺春"
+      },
+      "total": 1,
+      "expected": 1,
+      "pass": true,
+      "inspected": 1,
+      "limited": false,
+      "workerMs": [
+        1.7,
+        1.2,
+        1
+      ],
+      "roundtripMs": [
+        4.9,
+        3.8,
+        3.5
+      ],
+      "medianWorkerMs": 1.2,
+      "medianRoundtripMs": 3.8
+    },
+    {
+      "params": {
+        "q": "资料 00037",
+        "mode": "exact"
+      },
+      "total": 1,
+      "expected": 1,
+      "pass": true,
+      "inspected": 2,
+      "limited": false,
+      "workerMs": [
+        241.3,
+        193.2,
+        233.3
+      ],
+      "roundtripMs": [
+        244.2,
+        196.1,
+        237.4
+      ],
+      "medianWorkerMs": 233.3,
+      "medianRoundtripMs": 237.4
+    },
+    {
+      "params": {
+        "q": "平衡二叉树 复杂度"
+      },
+      "total": 500,
+      "expected": 500,
+      "pass": true,
+      "inspected": 500,
+      "limited": false,
+      "workerMs": [
+        274.1,
+        267.9,
+        274.1
+      ],
+      "roundtripMs": [
+        280.7,
+        273.2,
+        279.2
+      ],
+      "medianWorkerMs": 274.1,
+      "medianRoundtripMs": 279.2
+    },
+    {
+      "params": {
+        "q": "navigtion",
+        "mode": "fuzzy"
+      },
+      "total": 1,
+      "expected": 1,
+      "pass": true,
+      "inspected": 2,
+      "limited": false,
+      "workerMs": [
+        3,
+        5.8,
+        3.3
+      ],
+      "roundtripMs": [
+        7.1,
+        9.5,
+        7.7
+      ],
+      "medianWorkerMs": 3.3,
+      "medianRoundtripMs": 7.7
+    },
+    {
+      "params": {
+        "q": "item-100111"
+      },
+      "total": 1,
+      "expected": 1,
+      "pass": true,
+      "inspected": 22,
+      "limited": false,
+      "workerMs": [
+        77.9,
+        66.3,
+        64.6
+      ],
+      "roundtripMs": [
+        82.2,
+        69.9,
+        68
+      ],
+      "medianWorkerMs": 66.3,
+      "medianRoundtripMs": 69.9
+    },
+    {
+      "params": {
+        "q": "操作系统"
+      },
+      "total": 2000,
+      "expected": 2000,
+      "pass": true,
+      "inspected": 2000,
+      "limited": false,
+      "workerMs": [
+        919.8,
+        1000.5,
+        1026
+      ],
+      "roundtripMs": [
+        925.9,
+        1006.1,
+        1032.3
+      ],
+      "medianWorkerMs": 1000.5,
+      "medianRoundtripMs": 1006.1
+    },
+    {
+      "params": {
+        "q": "笔记"
+      },
+      "total": 10001,
+      "expected": 10001,
+      "pass": true,
+      "inspected": 10002,
+      "limited": false,
+      "workerMs": [
+        4597,
+        4631.9,
+        4462.8
+      ],
+      "roundtripMs": [
+        4602.2,
+        4640.2,
+        4468.6
+      ],
+      "medianWorkerMs": 4597,
+      "medianRoundtripMs": 4602.2
+    },
+    {
+      "params": {
+        "q": "",
+        "filters": {
+          "model": "测试样本",
+          "star": true
+        }
+      },
+      "total": 358,
+      "expected": 358,
+      "pass": true,
+      "inspected": 0,
+      "limited": false,
+      "workerMs": [
+        232.9,
+        312.3,
+        370.9
+      ],
+      "roundtripMs": [
+        238.1,
+        319.3,
+        378.4
+      ],
+      "medianWorkerMs": 312.3,
+      "medianRoundtripMs": 319.3
+    },
+    {
+      "params": {
+        "q": "",
+        "filters": {
+          "area": "title"
+        }
+      },
+      "total": 10009,
+      "expected": 10009,
+      "pass": true,
+      "inspected": 0,
+      "limited": false,
+      "workerMs": [
+        463.7,
+        394.6,
+        406.8
+      ],
+      "roundtripMs": [
+        470.3,
+        402.5,
+        415.9
+      ],
+      "medianWorkerMs": 406.8,
+      "medianRoundtripMs": 415.9
+    },
+    {
+      "params": {
+        "q": "二叉树",
+        "filters": {
+          "tag": "重点"
+        }
+      },
+      "total": 250,
+      "expected": 250,
+      "pass": true,
+      "inspected": 500,
+      "limited": false,
+      "workerMs": [
+        240.2,
+        202.2,
+        197.3
+      ],
+      "roundtripMs": [
+        247.8,
+        207.6,
+        203.4
+      ],
+      "medianWorkerMs": 202.2,
+      "medianRoundtripMs": 207.6
+    }
+  ],
+  "external": [],
+  "errors": []
+}

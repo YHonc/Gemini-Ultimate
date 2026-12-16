@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16T04:20:46.252Z",
+  "brand": "Edg/159.0.4402.55",
+  "version": "HeadlessChrome/159.0.0.0",
+  "test": "synthetic, isolated, DNS disabled",
+  "extensions": 2,
+  "allInjected": true,
+  "mounts": 1,
+  "panels": 1,
+  "searchHighlight": true,
+  "formula": true,
+  "initial": 24,
+  "switchTo": {
+    "questions": 6,
+    "answers": 6,
+    "composer": true
+  },
+  "errors": [],
+  "warnings": [],
+  "companionMarkers": [
+    "gemini-extension-theme-background-override"
+  ],
+  "blocked": []
+}

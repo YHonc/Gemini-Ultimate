@@ -1,0 +1,32 @@
+{
+  "time": "2026-12-16T04:43:21.378Z",
+  "build": {
+    "capture.js": "eb2298f19b69ca4793490b8a987029277a8db352f358a0b51e8310b9bc853f46",
+    "content.js": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+    "locale-en.js": "3af659e053914876dea6375b4cd3bae7de03e03a54887707c7e6ab1e57ef53ce",
+    "locale-zh-TW.js": "da117bf2a0b410933debba17a89783a493cda32aff6455f011432da964c35be7",
+    "manifest.json": "4da2b0e6dce074945c810d76f0a411e004423da4e5f5929b6aaef529ee2fb2f5",
+    "panel.js": "70e63fbc9a52309bada627e33408e412eb36626a9621be55e01bfbd7adb5d04f",
+    "popup.html": "3d1eb60e4763f6574e0af15263be71fe69beae3bd8498e2e3c70efe873b3b402",
+    "popup.js": "c3ac89bc7f2da2d195d69d7ee9d428887c03e05943b4cc90bc79b86068afe201",
+    "preview.html": "786270cd04f96c7aa71f7607c447effd73bd0f6979ca91aab4e928f59b970188",
+    "preview.js": "e450f987c174072a46b95b2130a85d24415d2e01b38fc8e2ac8fd1f6e73c99c2",
+    "settings.html": "d120702ad71050c4de25f9e729c09458bbc45c3971f279a1f119ca91fcbbfece",
+    "settings.js": "a5d8618fee92b695426f3e0edf61ef71dbfb9e3cb5edd8d3dd338dab04f621f6",
+    "worker.js": "bb6b7e3df4c54b2b00ce52456ffc7d93150fcf28ac843c2d7e1fb485be412aec",
+    "icon/128.png": "1f6e0238f00edabecc7772bb78b83e1005bd737c58c15ff9f128999a0d79aeab",
+    "icon/16.png": "b397093ce540b08052eae9200ed49201d638460a14ed3c027892249cf58c32af",
+    "icon/32.png": "364667cedbc9749f23709bdad5d70bb29fe7d7b9db050321ba4c1a8ebcf03a1a",
+    "icon/48.png": "7d9d385e66a2626860f84aebf96d10c9c0fded71967f6c29d4b8a38f11bf70ec"
+  },
+  "edge": "Edg/159.0.4402.55",
+  "paused": {
+    "disabled": true,
+    "buttons": [
+      "恢复增强"
+    ],
+    "selects": 0,
+    "duplicate": false
+  },
+  "resumed": true
+}

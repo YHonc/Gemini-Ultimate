@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 310" width="1280" height="310" role="img" aria-labelledby="title desc" lang="zh">
+  <title id="title">Gemini Ultimate</title>
+  <desc id="desc">在上千轮对话里，找回那一句。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#062f2e"/><stop offset=".67" stop-color="#0b4c46"/><stop offset="1" stop-color="#11695b"/></linearGradient>
+    <linearGradient id="page" x1="0" y1="1" x2=".8" y2="0"><stop stop-color="#cff2df"/><stop offset=".7" stop-color="#f4fcf0"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <clipPath id="bounds"><rect width="1280" height="310" rx="24"/></clipPath>
+    <pattern width="22" height="22" id="dots" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#95e0c8" opacity=".35"/></pattern>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1280" height="310" fill="url(#bg)"/>
+    <rect x="828" y="0" width="480" height="310" fill="url(#dots)"/>
+    <path d="M420 343 C699 185 525 210 822 89 S1139 90 1315 -124" stroke="#66c9ac" stroke-opacity="0.070" fill="none" stroke-width="1.35"/><path d="M448 343 C721 185 553 210 846 89 S1160 90 1315 -103" stroke="#66c9ac" stroke-opacity="0.084" fill="none" stroke-width="1.35"/><path d="M476 343 C743 185 581 210 870 89 S1181 90 1315 -82" stroke="#66c9ac" stroke-opacity="0.098" fill="none" stroke-width="1.35"/><path d="M504 343 C765 185 609 210 894 89 S1202 90 1315 -61" stroke="#66c9ac" stroke-opacity="0.112" fill="none" stroke-width="1.35"/><path d="M532 343 C787 185 637 210 918 89 S1223 90 1315 -40" stroke="#66c9ac" stroke-opacity="0.126" fill="none" stroke-width="1.35"/><path d="M560 343 C809 185 665 210 942 89 S1244 90 1315 -19" stroke="#66c9ac" stroke-opacity="0.140" fill="none" stroke-width="1.35"/><path d="M588 343 C831 185 693 210 966 89 S1265 90 1315 2" stroke="#66c9ac" stroke-opacity="0.154" fill="none" stroke-width="1.35"/><path d="M616 343 C853 185 721 210 990 89 S1286 90 1315 23" stroke="#66c9ac" stroke-opacity="0.168" fill="none" stroke-width="1.35"/><path d="M644 343 C875 185 749 210 1014 89 S1307 90 1315 44" stroke="#66c9ac" stroke-opacity="0.182" fill="none" stroke-width="1.35"/><path d="M672 343 C897 185 777 210 1038 89 S1328 90 1315 65" stroke="#66c9ac" stroke-opacity="0.196" fill="none" stroke-width="1.35"/><path d="M700 343 C919 185 805 210 1062 89 S1349 90 1315 86" stroke="#66c9ac" stroke-opacity="0.210" fill="none" stroke-width="1.35"/><path d="M728 343 C941 185 833 210 1086 89 S1370 90 1315 107" stroke="#66c9ac" stroke-opacity="0.224" fill="none" stroke-width="1.35"/>
+    <g transform="translate(65 67)">
+      <rect x="0" y="0" width="82" height="82" rx="21" fill="#0a5e56" stroke="#74c9b3" stroke-opacity=".52" stroke-width="1.5"/>
+      <path d="M22 21v20a18 18 0 0 0 36 0v-5" fill="none" stroke="#f3fffb" stroke-width="10"/>
+      <path transform="translate(58 21) scale(0.625)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#ffcf70"/>
+    </g>
+    <text x="172" y="132" font-family="Segoe UI,Inter,Arial,sans-serif" font-weight="700" font-size="75" letter-spacing="-3.2" fill="#f5fff9">Gemini Ultimate</text>
+    <text x="68" y="206" font-family="Segoe UI,Microsoft YaHei UI,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="33" letter-spacing="1.15" font-weight="500" fill="#ceefe1">在上千轮对话里，找回那一句。</text>
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="14.25" font-weight="600" letter-spacing="2.45" fill="#89cfb9">
+      <text x="70" y="264">EDGE</text><circle cx="138" cy="259" r="2.75" fill="#ffcf70"/>
+      <text x="158" y="264">CHROME</text><circle cx="256" cy="259" r="2.75" fill="#ffcf70"/>
+      <text x="277" y="264">LOCAL FIRST</text>
+    </g>
+    <g transform="translate(1006 164) rotate(15)">
+      <rect x="-89" y="-118" width="244" height="297" rx="19" fill="#459e85" stroke="#83d6b8" stroke-width="2"/>
+      <path d="M111-117v61l14-12 14 12v-61" fill="#ffcb69"/>
+    </g>
+    <g transform="translate(957 177) rotate(-9)">
+      <rect x="-118" y="-118" width="244" height="301" rx="19" fill="#052d2b" opacity=".3"/>
+      <rect x="-123" y="-124" width="244" height="301" rx="19" fill="url(#page)"/>
+      <circle cx="-96" cy="-95" r="6.5" fill="#17816d"/>
+      <path d="M-79 -95h73" stroke="#196557" stroke-width="7" stroke-linecap="round"/><path d="M70 -95h24" stroke="#84b8a7" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-101-73H98" fill="none" stroke="#bddcce" stroke-width="1.5"/>
+      <g font-family="Consolas,Menlo,monospace" font-size="15" fill="#62988b">
+        <text x="-99" y="-43">845</text><path d="M-51 -48h111" stroke="#a5cfc6" stroke-width="6" stroke-linecap="round"/>
+        <text x="-99" y="-5">846</text><path d="M-51 -10h93" stroke="#a5cfc6" stroke-width="6" stroke-linecap="round"/>
+        <text x="-99" y="90">848</text><path d="M-51 85h132" stroke="#a5cfc6" stroke-width="6" stroke-linecap="round"/>
+        <text x="-99" y="128">849</text><path d="M-51 123h75" stroke="#a5cfc6" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g transform="translate(977 199) rotate(-9)">
+      <rect x="-167" y="-24" width="330" height="62" rx="14" fill="#052e28" opacity=".16"/>
+      <rect x="-167" y="-32" width="330" height="62" rx="14" fill="#ffd179" stroke="#ffe5a9" stroke-width="2"/>
+      <text x="-144" y="9" font-size="30" font-family="Consolas,Menlo,monospace" font-weight="700" fill="#22443b">847</text>
+      <path d="M-61 -9h143" stroke="#365f50" stroke-width="7" stroke-linecap="round"/><path d="M-61 8h91" stroke="#8f915b" stroke-width="6" stroke-linecap="round"/>
+      <path d="M113-13q0-4 4-4h14q4 0 4 4v25l-11-8-11 8z" fill="none" stroke="#225245" stroke-linejoin="round" stroke-width="3.3"/>
+    </g>
+    <path transform="translate(787 84) scale(0.9583333333333334)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#ffda91"/><path transform="translate(766 115) scale(0.375)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#a4e0c7"/><path transform="translate(1185 93) scale(1.0416666666666667)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#eaffee"/><path transform="translate(1212 61) scale(0.4166666666666667)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#ffcf70"/><path transform="translate(1181 252) scale(0.5)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#8cdabe"/>
+  </g>
+</svg>

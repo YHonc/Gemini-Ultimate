@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16T04:20:56.522Z",
+  "brand": "Chrome/158.0.8127.108",
+  "version": "HeadlessChrome/158.0.0.0",
+  "test": "synthetic, isolated, DNS disabled",
+  "extensions": 1,
+  "allInjected": true,
+  "mounts": 1,
+  "panels": 1,
+  "searchHighlight": true,
+  "formula": true,
+  "initial": 24,
+  "switchTo": {
+    "questions": 6,
+    "answers": 6,
+    "composer": true
+  },
+  "errors": [],
+  "warnings": [],
+  "companionMarkers": [],
+  "blocked": []
+}

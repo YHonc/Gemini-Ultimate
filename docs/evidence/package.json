@@ -1,0 +1,102 @@
+{
+  "time": "2026-12-16T04:12:34.2147660Z",
+  "name": "Gemini-Ultimate-1.2.0-Edge.zip",
+  "version": "1.2.0",
+  "bytes": 745031,
+  "sha256": "77fd16364cd40786c4fe56b0dbf953bc7d26218066a99a73369fecaf63e654a4",
+  "rootManifest": true,
+  "sameFiles": true,
+  "permissions": [
+    "storage"
+  ],
+  "matches": [
+    "https://gemini.google.com/*"
+  ],
+  "entries": [
+    {
+      "path": "capture.js",
+      "bytes": 23820,
+      "sha256": "eb2298f19b69ca4793490b8a987029277a8db352f358a0b51e8310b9bc853f46"
+    },
+    {
+      "path": "content.js",
+      "bytes": 228344,
+      "sha256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6"
+    },
+    {
+      "path": "locale-en.js",
+      "bytes": 71633,
+      "sha256": "3af659e053914876dea6375b4cd3bae7de03e03a54887707c7e6ab1e57ef53ce"
+    },
+    {
+      "path": "locale-zh-TW.js",
+      "bytes": 72444,
+      "sha256": "da117bf2a0b410933debba17a89783a493cda32aff6455f011432da964c35be7"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1350,
+      "sha256": "4da2b0e6dce074945c810d76f0a411e004423da4e5f5929b6aaef529ee2fb2f5"
+    },
+    {
+      "path": "panel.js",
+      "bytes": 118974,
+      "sha256": "70e63fbc9a52309bada627e33408e412eb36626a9621be55e01bfbd7adb5d04f"
+    },
+    {
+      "path": "popup.html",
+      "bytes": 262,
+      "sha256": "3d1eb60e4763f6574e0af15263be71fe69beae3bd8498e2e3c70efe873b3b402"
+    },
+    {
+      "path": "popup.js",
+      "bytes": 36375,
+      "sha256": "c3ac89bc7f2da2d195d69d7ee9d428887c03e05943b4cc90bc79b86068afe201"
+    },
+    {
+      "path": "preview.html",
+      "bytes": 280,
+      "sha256": "786270cd04f96c7aa71f7607c447effd73bd0f6979ca91aab4e928f59b970188"
+    },
+    {
+      "path": "preview.js",
+      "bytes": 67456,
+      "sha256": "e450f987c174072a46b95b2130a85d24415d2e01b38fc8e2ac8fd1f6e73c99c2"
+    },
+    {
+      "path": "settings.html",
+      "bytes": 275,
+      "sha256": "d120702ad71050c4de25f9e729c09458bbc45c3971f279a1f119ca91fcbbfece"
+    },
+    {
+      "path": "settings.js",
+      "bytes": 70870,
+      "sha256": "a5d8618fee92b695426f3e0edf61ef71dbfb9e3cb5edd8d3dd338dab04f621f6"
+    },
+    {
+      "path": "worker.js",
+      "bytes": 47649,
+      "sha256": "bb6b7e3df4c54b2b00ce52456ffc7d93150fcf28ac843c2d7e1fb485be412aec"
+    },
+    {
+      "path": "icon/128.png",
+      "bytes": 1949,
+      "sha256": "1f6e0238f00edabecc7772bb78b83e1005bd737c58c15ff9f128999a0d79aeab"
+    },
+    {
+      "path": "icon/16.png",
+      "bytes": 330,
+      "sha256": "b397093ce540b08052eae9200ed49201d638460a14ed3c027892249cf58c32af"
+    },
+    {
+      "path": "icon/32.png",
+      "bytes": 497,
+      "sha256": "364667cedbc9749f23709bdad5d70bb29fe7d7b9db050321ba4c1a8ebcf03a1a"
+    },
+    {
+      "path": "icon/48.png",
+      "bytes": 837,
+      "sha256": "7d9d385e66a2626860f84aebf96d10c9c0fded71967f6c29d4b8a38f11bf70ec"
+    }
+  ]
+}

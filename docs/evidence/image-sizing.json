@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16T04:23:33.030Z",
+  "browser": "Edg/159.0.4402.55",
+  "images": [
+    {
+      "source": [
+        2200,
+        1050
+      ],
+      "width": 1424.984375,
+      "height": 680.109375,
+      "parentWidth": 1425,
+      "embedded": true,
+      "ratioError": 0.000004699277564523818
+    },
+    {
+      "source": [
+        630,
+        2400
+      ],
+      "width": 211.3125,
+      "height": 805.03125,
+      "parentWidth": 1425,
+      "embedded": true,
+      "ratioError": 0.00003881836885222256
+    }
+  ],
+  "bytes": 167149,
+  "sha256": "97153023c2358e79fc4acc33661a353038d713cf42fc62f1a333ac4568b06727"
+}

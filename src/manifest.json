@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Ultimate",
+  "version": "1.2.0",
+  "description": "在 Gemini 中整理对话、检索历史、复制公式、导出文档，按需优化长对话。数据仅保存在本机。",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icon/16.png",
+    "32": "icon/32.png",
+    "48": "icon/48.png",
+    "128": "icon/128.png"
+  },
+  "action": {
+    "default_title": "Gemini Ultimate",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "panel.js",
+        "capture.js",
+        "locale-en.js",
+        "locale-zh-TW.js"
+      ],
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "use_dynamic_url": true
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'self'; img-src 'self' data: blob:; form-action 'none'; frame-src 'self' blob:; font-src 'self' data:"
+  }
+}

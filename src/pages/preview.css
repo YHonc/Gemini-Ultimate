@@ -1,0 +1,242 @@
+body {
+  background: #f1f3f2;
+  min-width: 300px;
+  --gu-muted: #5f706a;
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  padding: 14px clamp(16px, 4.2vw, 68px);
+  background: white;
+  border-bottom: 1px solid var(--gu-rule);
+  gap: 20px;
+  min-height: 64px;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.identity img {
+  width: 30px;
+  height: 30px;
+}
+.topbar h1 {
+  font-size: 18px;
+}
+.topbar .primary {
+  padding: 9px 16px;
+  min-height: 39px;
+}
+.summary {
+  font-size: 13px;
+  color: var(--gu-muted);
+}
+.preview-shell {
+  max-width: 1330px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  margin: 0 auto;
+  gap: clamp(20px, 2.8vw, 44px);
+  padding: 30px clamp(18px, 4vw, 62px) 64px;
+  align-items: start;
+}
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 21px 20px 23px;
+  position: sticky;
+  top: 94px;
+  max-height: calc(100vh - 117px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--gu-panel);
+  border: 1px solid var(--gu-rule);
+  border-radius: 15px;
+  scrollbar-width: thin;
+}
+.controls h2 {
+  font-size: 17px;
+}
+.controls h3 {
+  font-size: 14px;
+  margin-top: 5px;
+}
+.controls select,
+.controls input {
+  font-size: 13px;
+}
+.name-hint {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: -9px;
+  justify-content: space-between;
+}
+.name-hint .help > span {
+  left: auto;
+  right: -3px;
+}
+.choices {
+  display: grid;
+  gap: 7px;
+}
+.choices .switch {
+  font-weight: 400;
+  font-size: 13px;
+  min-height: 29px;
+}
+.notes {
+  border-top: 1px solid var(--gu-rule);
+  padding-top: 13px;
+  display: grid;
+  gap: 7px;
+}
+.notes p {
+  font-size: 12px;
+}
+.document-view {
+  min-width: 0;
+  display: grid;
+  gap: 16px;
+}
+.document-view > .paper {
+  border-radius: 6px;
+  box-shadow:
+    0 2px 10px #102f240a,
+    0 1px 3px #102f240d;
+  min-height: 65vh;
+  border: 1px solid #e4e8e6;
+  overflow: hidden;
+}
+.document-view > .line select {
+  max-width: 65%;
+}
+.document-view .jump-to {
+  width: 88px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.skipped p {
+  overflow-wrap: anywhere;
+  margin-top: 7px;
+}
+.skipped .btn {
+  margin-top: 10px;
+}
+.document-view > .line .badge {
+  color: var(--gu-muted);
+  background: var(--gu-panel);
+}
+.error-banner,
+.progress {
+  padding: 18px 24px;
+  color: var(--gu-muted);
+  text-align: center;
+}
+.error-banner {
+  color: #9e4231;
+  background: #fff4e6;
+}
+.progress {
+  font-size: 15px;
+  margin-top: 20vh;
+}
+.nothing {
+  min-height: 54vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+}
+.raw {
+  padding: 13px 18px;
+  border: 1px solid var(--gu-rule);
+  background: #fff;
+  border-radius: 10px;
+}
+.raw pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  padding: 18px 0;
+  max-height: 460px;
+  overflow: auto;
+  font: 13px/1.6 var(--gu-mono);
+}
+.raw summary,
+.skipped summary {
+  font-size: 13px;
+  color: var(--gu-muted);
+}
+@media screen {
+  .print-stage {
+    position: absolute;
+    top: 0;
+    left: -10000px;
+    width: 675px;
+    pointer-events: none;
+    visibility: hidden;
+  }
+}
+@media (max-width: 850px) {
+  .preview-shell {
+    grid-template-columns: 1fr;
+    padding-inline: 13px;
+    gap: 16px;
+  }
+  .controls {
+    position: static;
+    max-height: none;
+    order: -1;
+  }
+  .choices {
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 20px;
+  }
+  .summary {
+    display: none;
+  }
+  .topbar {
+    gap: 6px;
+    padding: 10px 14px;
+    min-height: 57px;
+  }
+  .topbar h1 {
+    font-size: 16px;
+  }
+  .topbar .primary {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .identity img {
+    width: 26px;
+    height: 26px;
+  }
+  .document-view > .paper {
+    min-height: 0;
+  }
+  .preview-shell {
+    padding-top: 14px;
+  }
+}
+@media print {
+  body > *:not(.print-stage) {
+    display: none !important;
+  }
+  .print-stage,
+  .print-stage[hidden] {
+    display: block !important;
+    visibility: visible;
+    position: static;
+    width: auto;
+  }
+  .print-stage article {
+    padding-inline: 0;
+  }
+}

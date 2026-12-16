@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16T04:21:31.562Z",
+  "scope": "Signed out, public shares. Clipboard inspected at API boundary.",
+  "cases": [
+    {
+      "sample": "code",
+      "before": {
+        "n": 4,
+        "chars": 2382,
+        "mathml": 3,
+        "blocks": 2
+      },
+      "inTables": 0,
+      "formulas": {
+        "count": 4,
+        "exact": 4,
+        "empty": 0
+      },
+      "clickExact": true,
+      "codeExact": true,
+      "gallery": "6 项",
+      "galleryMath": 4,
+      "hasMarkerInView": true,
+      "after": {
+        "n": 4,
+        "chars": 2382,
+        "visibleEnd": true,
+        "formulasWithoutBoxes": 0,
+        "overflow": 0
+      },
+      "pageErrors": 0
+    },
+    {
+      "sample": "math",
+      "before": {
+        "n": 548,
+        "chars": 22420,
+        "mathml": 542,
+        "blocks": 0
+      },
+      "inTables": 6,
+      "formulas": {
+        "count": 548,
+        "exact": 548,
+        "empty": 0
+      },
+      "clickExact": true,
+      "gallery": "549 项",
+      "galleryMath": 548,
+      "hasMarkerInView": true,
+      "after": {
+        "n": 548,
+        "chars": 22420,
+        "visibleEnd": true,
+        "formulasWithoutBoxes": 0,
+        "overflow": 0
+      },
+      "pageErrors": 0
+    }
+  ],
+  "browser": "Edg/159.0.4402.55",
+  "editor": {
+    "inserted": true,
+    "nativeSendAppeared": true,
+    "noUserTurn": true,
+    "cleared": true
+  }
+}

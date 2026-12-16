@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-16T04:43:30.876Z",
+  "browser": "Edg/159.0.4402.55",
+  "component": "Lifecycle source bundle, synthetic browser events",
+  "result": {
+    "healthy": 7,
+    "faults": 3,
+    "released": 1,
+    "notices": 1,
+    "unhandled": 0,
+    "recovered": 1,
+    "isolated": true
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16T04:20:59.971Z",
+  "browser": "Edg/159.0.4402.55",
+  "routes": [
+    {
+      "path": "app",
+      "warnings": [],
+      "errors": 0,
+      "failedResources": 0,
+      "status": 200,
+      "readyMs": 2896,
+      "modelReadyMs": 5822,
+      "detectedOptions": 4,
+      "unavailable": 3,
+      "darkContrast": 13.24,
+      "liveEditor": true,
+      "topControlsClear": true,
+      "passed": true
+    },
+    {
+      "path": "public-code",
+      "warnings": [],
+      "errors": 0,
+      "failedResources": 0,
+      "status": 200,
+      "readyMs": 3327,
+      "dom": {
+        "questions": 1,
+        "answers": 1,
+        "math": 4,
+        "tables": 0,
+        "code": 2,
+        "tagged": 0
+      },
+      "outline": 1,
+      "responseLinks": 1,
+      "preview": {
+        "questions": 1,
+        "answers": 1,
+        "math": 4,
+        "mathml": 3,
+        "tables": 0,
+        "code": 2
+      },
+      "exportErrors": 0,
+      "passed": true
+    },
+    {
+      "path": "public-math",
+      "warnings": [],
+      "errors": 0,
+      "failedResources": 0,
+      "status": 200,
+      "readyMs": 5396,
+      "dom": {
+        "questions": 1,
+        "answers": 1,
+        "math": 548,
+        "tables": 1,
+        "code": 0,
+        "tagged": 28
+      },
+      "outline": 1,
+      "responseLinks": 1,
+      "preview": {
+        "questions": 1,
+        "answers": 1,
+        "math": 548,
+        "mathml": 542,
+        "tables": 1,
+        "code": 0
+      },
+      "exportErrors": 0,
+      "passed": true
+    }
+  ],
+  "contentSHA256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6"
+}

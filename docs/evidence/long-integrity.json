@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16T04:18:29.735Z",
+  "browser": "Edg/159.0.4402.55",
+  "turns": 1000,
+  "sha256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "before": {
+    "users": 1000,
+    "answers": 1000,
+    "math": 334,
+    "tables": 167,
+    "code": 167,
+    "images": 167,
+    "chars": 120198
+  },
+  "counts": {
+    "total": 120,
+    "indexed": 1,
+    "tags": [],
+    "models": [
+      "本地测试模型"
+    ],
+    "attachments": [],
+    "messages": 2000
+  },
+  "indexMs": 8169,
+  "offscreenCandidates": 999,
+  "landedOn": 847,
+  "folded": 167,
+  "export": {
+    "users": 1000,
+    "answers": 1000,
+    "math": 334,
+    "tables": 167,
+    "code": 167,
+    "images": 167,
+    "end": true
+  },
+  "after": {
+    "users": 1000,
+    "answers": 1000,
+    "math": 334,
+    "tables": 167,
+    "code": 167,
+    "images": 167,
+    "chars": 120198
+  },
+  "errors": [],
+  "requests": [],
+  "warnings": [],
+  "elapsedMs": 13350
+}

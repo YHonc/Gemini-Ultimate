@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-16T04:23:25.670Z",
+  "browser": "Edg/159.0.4402.55",
+  "scope": {
+    "count": 70,
+    "displayed": 48,
+    "denied": true,
+    "subset": true,
+    "privateText": false
+  },
+  "filteredMessages": 70,
+  "cancelled": true,
+  "changedSnapshotRejected": true,
+  "printStageChats": 70,
+  "printStageMessages": 140,
+  "printStageReleased": true,
+  "privateNotesExcluded": true
+}

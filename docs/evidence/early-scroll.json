@@ -1,0 +1,917 @@
+{
+  "created": "2026-12-16T05:15:20.250Z",
+  "rounds": 3,
+  "variants": [
+    "native",
+    "previous",
+    "common"
+  ],
+  "counts": [
+    320,
+    1000
+  ],
+  "sha256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "previousHash": "b15ebf4a8f8d935b87145e87262896780a12c24c52f91e8e6f06e0855f2ce5fa",
+  "trials": [
+    {
+      "variant": "native",
+      "turns": 320,
+      "run": 1,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 255.7,
+      "paintMs": 500,
+      "delayMs": 3.7,
+      "startMs": 603.7,
+      "steps": 153,
+      "elapsed": 1005.5,
+      "firstGap": 0.3,
+      "longest": 37.2,
+      "p95": 13,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 152.16,
+      "end": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "short": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "settled": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "turns": 320,
+      "run": 1,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 557.5,
+      "paintMs": 704,
+      "delayMs": 11.9,
+      "startMs": 815.9,
+      "steps": 109,
+      "elapsed": 1002.1,
+      "firstGap": 2.8,
+      "longest": 31.6,
+      "p95": 23.9,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 108.77,
+      "end": {
+        "height": 338225,
+        "top": 254414,
+        "turn": 239,
+        "offset": -60.69,
+        "progress": 75.38
+      },
+      "short": {
+        "height": 338225,
+        "top": 254414,
+        "turn": 239,
+        "offset": -60.69,
+        "progress": 75.38
+      },
+      "settled": {
+        "height": 338225,
+        "top": 254414,
+        "turn": 239,
+        "offset": -60.69,
+        "progress": 75.38
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "turns": 320,
+      "run": 1,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 253.3,
+      "paintMs": 656,
+      "delayMs": 16.4,
+      "startMs": 772.4,
+      "steps": 119,
+      "elapsed": 1024.6,
+      "firstGap": 0,
+      "longest": 27.9,
+      "p95": 19.1,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 116.14,
+      "end": {
+        "height": 353048,
+        "top": 266382,
+        "turn": 241,
+        "offset": 115.75,
+        "progress": 75.61
+      },
+      "short": {
+        "height": 353149,
+        "top": 266483,
+        "turn": 241,
+        "offset": 115.72,
+        "progress": 75.61
+      },
+      "settled": {
+        "height": 353990,
+        "top": 266483,
+        "turn": 241,
+        "offset": 115.72,
+        "progress": 75.43
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "turns": 320,
+      "run": 2,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 248.2,
+      "paintMs": 848,
+      "delayMs": 9.7,
+      "startMs": 957.7,
+      "steps": 99,
+      "elapsed": 1002.8,
+      "firstGap": 5.6,
+      "longest": 38.7,
+      "p95": 30.3,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 98.72,
+      "end": {
+        "height": 338030,
+        "top": 251056,
+        "turn": 236,
+        "offset": -0.5,
+        "progress": 74.43
+      },
+      "short": {
+        "height": 338030,
+        "top": 251056,
+        "turn": 236,
+        "offset": -0.5,
+        "progress": 74.43
+      },
+      "settled": {
+        "height": 338030,
+        "top": 251056,
+        "turn": 236,
+        "offset": -0.5,
+        "progress": 74.43
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "turns": 320,
+      "run": 2,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 358.4,
+      "paintMs": 504,
+      "delayMs": 16.3,
+      "startMs": 620.3,
+      "steps": 126,
+      "elapsed": 1004.9,
+      "firstGap": 19.1,
+      "longest": 33.3,
+      "p95": 19.1,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 125.39,
+      "end": {
+        "height": 352879,
+        "top": 265793,
+        "turn": 240,
+        "offset": -569.75,
+        "progress": 75.48
+      },
+      "short": {
+        "height": 353003,
+        "top": 265916,
+        "turn": 240,
+        "offset": -569.34,
+        "progress": 75.49
+      },
+      "settled": {
+        "height": 353990,
+        "top": 266062,
+        "turn": 240,
+        "offset": -569.5,
+        "progress": 75.32
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "turns": 320,
+      "run": 2,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 295.4,
+      "paintMs": 456,
+      "delayMs": 13.8,
+      "startMs": 569.8,
+      "steps": 149,
+      "elapsed": 1002.1,
+      "firstGap": 0.3,
+      "longest": 32.6,
+      "p95": 16.6,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 148.69,
+      "end": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "short": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "settled": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "turns": 320,
+      "run": 3,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 238.9,
+      "paintMs": 644,
+      "delayMs": 1.7,
+      "startMs": 745.7,
+      "steps": 132,
+      "elapsed": 1002.3,
+      "firstGap": 2.7,
+      "longest": 29.3,
+      "p95": 15,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 131.7,
+      "end": {
+        "height": 353036,
+        "top": 266177,
+        "turn": 241,
+        "offset": 309.53,
+        "progress": 75.55
+      },
+      "short": {
+        "height": 353104,
+        "top": 266244,
+        "turn": 241,
+        "offset": 309.84,
+        "progress": 75.56
+      },
+      "settled": {
+        "height": 353990,
+        "top": 266289,
+        "turn": 241,
+        "offset": 309.72,
+        "progress": 75.38
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "turns": 320,
+      "run": 3,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 230.3,
+      "paintMs": 464,
+      "delayMs": 4.4,
+      "startMs": 568.4,
+      "steps": 135,
+      "elapsed": 1008.9,
+      "firstGap": 0.3,
+      "longest": 132.8,
+      "p95": 16.7,
+      "over50": 1,
+      "blockedMs": 82.8,
+      "fps": 133.81,
+      "end": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "short": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "settled": {
+        "height": 331940,
+        "top": 251696,
+        "turn": 243,
+        "offset": 370.94,
+        "progress": 76
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "turns": 320,
+      "run": 3,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 249.9,
+      "paintMs": 876,
+      "delayMs": 10.6,
+      "startMs": 986.6,
+      "steps": 104,
+      "elapsed": 1003.6,
+      "firstGap": 0.4,
+      "longest": 41.8,
+      "p95": 27.7,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 103.63,
+      "end": {
+        "height": 338086,
+        "top": 251056,
+        "turn": 236,
+        "offset": 55.25,
+        "progress": 74.42
+      },
+      "short": {
+        "height": 338086,
+        "top": 251056,
+        "turn": 236,
+        "offset": 55.25,
+        "progress": 74.42
+      },
+      "settled": {
+        "height": 338086,
+        "top": 251056,
+        "turn": 236,
+        "offset": 55.25,
+        "progress": 74.42
+      },
+      "total": {
+        "answers": 320,
+        "users": 320,
+        "formulas": 640,
+        "tables": 320,
+        "code": 320,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "turns": 1000,
+      "run": 1,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 708.6,
+      "paintMs": 1036,
+      "delayMs": 11.1,
+      "startMs": 1147.1,
+      "steps": 149,
+      "elapsed": 1005.3,
+      "firstGap": 0.3,
+      "longest": 66.6,
+      "p95": 11.6,
+      "over50": 1,
+      "blockedMs": 16.6,
+      "fps": 148.21,
+      "end": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "short": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "settled": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "turns": 1000,
+      "run": 1,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 704.2,
+      "paintMs": 2020,
+      "delayMs": 12.9,
+      "startMs": 2132.9,
+      "steps": 36,
+      "elapsed": 1028.8,
+      "firstGap": 1.9,
+      "longest": 149,
+      "p95": 67.7,
+      "over50": 4,
+      "blockedMs": 133.8,
+      "fps": 34.99,
+      "end": {
+        "height": 1037975,
+        "top": 796133,
+        "turn": 766,
+        "offset": -289.03,
+        "progress": 76.75
+      },
+      "short": {
+        "height": 1037975,
+        "top": 796133,
+        "turn": 766,
+        "offset": -289.03,
+        "progress": 76.75
+      },
+      "settled": {
+        "height": 1037975,
+        "top": 796133,
+        "turn": 766,
+        "offset": -289.03,
+        "progress": 76.75
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "turns": 1000,
+      "run": 1,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 924.1,
+      "paintMs": 1072,
+      "delayMs": 148.2,
+      "startMs": 1320.2,
+      "steps": 101,
+      "elapsed": 1000.8,
+      "firstGap": 15.9,
+      "longest": 31.7,
+      "p95": 11.3,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 100.92,
+      "end": {
+        "height": 1099117,
+        "top": 831689,
+        "turn": 756,
+        "offset": 203.41,
+        "progress": 75.72
+      },
+      "short": {
+        "height": 1099690,
+        "top": 832261,
+        "turn": 756,
+        "offset": 203.56,
+        "progress": 75.73
+      },
+      "settled": {
+        "height": 1106219,
+        "top": 836098,
+        "turn": 756,
+        "offset": 203.38,
+        "progress": 75.63
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "turns": 1000,
+      "run": 2,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 697.2,
+      "paintMs": 1868,
+      "delayMs": 16.7,
+      "startMs": 1984.7,
+      "steps": 42,
+      "elapsed": 1004.9,
+      "firstGap": 17.9,
+      "longest": 142.8,
+      "p95": 33.3,
+      "over50": 1,
+      "blockedMs": 92.8,
+      "fps": 41.8,
+      "end": {
+        "height": 1039187,
+        "top": 796133,
+        "turn": 765,
+        "offset": -96.97,
+        "progress": 76.66
+      },
+      "short": {
+        "height": 1039187,
+        "top": 796133,
+        "turn": 765,
+        "offset": -96.97,
+        "progress": 76.66
+      },
+      "settled": {
+        "height": 1039187,
+        "top": 796133,
+        "turn": 765,
+        "offset": -96.97,
+        "progress": 76.66
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "turns": 1000,
+      "run": 2,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 929.5,
+      "paintMs": 1080,
+      "delayMs": 167.7,
+      "startMs": 1347.7,
+      "steps": 100,
+      "elapsed": 1001.7,
+      "firstGap": 16.6,
+      "longest": 52.6,
+      "p95": 11.8,
+      "over50": 1,
+      "blockedMs": 2.6,
+      "fps": 99.83,
+      "end": {
+        "height": 1098837,
+        "top": 831689,
+        "turn": 756,
+        "offset": -88.28,
+        "progress": 75.74
+      },
+      "short": {
+        "height": 1099196,
+        "top": 832048,
+        "turn": 756,
+        "offset": -88.28,
+        "progress": 75.75
+      },
+      "settled": {
+        "height": 1106219,
+        "top": 836390,
+        "turn": 756,
+        "offset": -88.62,
+        "progress": 75.66
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "turns": 1000,
+      "run": 2,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 702.6,
+      "paintMs": 1020,
+      "delayMs": 1.4,
+      "startMs": 1121.4,
+      "steps": 97,
+      "elapsed": 1024.9,
+      "firstGap": 0.4,
+      "longest": 39.1,
+      "p95": 32.3,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 94.64,
+      "end": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "short": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "settled": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "turns": 1000,
+      "run": 3,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 913.8,
+      "paintMs": 1060,
+      "delayMs": 158.8,
+      "startMs": 1318.8,
+      "steps": 96,
+      "elapsed": 1002.7,
+      "firstGap": 15.3,
+      "longest": 44.8,
+      "p95": 22.1,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 95.74,
+      "end": {
+        "height": 1098758,
+        "top": 831689,
+        "turn": 756,
+        "offset": -166.81,
+        "progress": 75.74
+      },
+      "short": {
+        "height": 1099308,
+        "top": 832239,
+        "turn": 756,
+        "offset": -167.09,
+        "progress": 75.76
+      },
+      "settled": {
+        "height": 1106219,
+        "top": 836468,
+        "turn": 756,
+        "offset": -166.62,
+        "progress": 75.66
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "turns": 1000,
+      "run": 3,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 736.1,
+      "paintMs": 1052,
+      "delayMs": 13,
+      "startMs": 1165,
+      "steps": 154,
+      "elapsed": 1003.1,
+      "firstGap": 0.3,
+      "longest": 68.8,
+      "p95": 11.5,
+      "over50": 1,
+      "blockedMs": 18.8,
+      "fps": 153.52,
+      "end": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "short": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "settled": {
+        "height": 1037313,
+        "top": 787780,
+        "turn": 759,
+        "offset": -459.81,
+        "progress": 76
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "turns": 1000,
+      "run": 3,
+      "edge": "Edg/159.0.4402.55",
+      "domMs": 671.5,
+      "paintMs": 1996,
+      "delayMs": 103.9,
+      "startMs": 2199.9,
+      "steps": 46,
+      "elapsed": 1001.3,
+      "firstGap": 0.2,
+      "longest": 44.1,
+      "p95": 32.9,
+      "over50": 0,
+      "blockedMs": 0,
+      "fps": 45.94,
+      "end": {
+        "height": 1039606,
+        "top": 785572,
+        "turn": 754,
+        "offset": -507.75,
+        "progress": 75.62
+      },
+      "short": {
+        "height": 1039660,
+        "top": 785572,
+        "turn": 754,
+        "offset": -507.75,
+        "progress": 75.61
+      },
+      "settled": {
+        "height": 1039660,
+        "top": 785572,
+        "turn": 754,
+        "offset": -507.75,
+        "progress": 75.61
+      },
+      "total": {
+        "answers": 1000,
+        "users": 1000,
+        "formulas": 2000,
+        "tables": 1000,
+        "code": 1000,
+        "sent": 0
+      },
+      "turnShift": 0,
+      "errors": [],
+      "requests": []
+    }
+  ]
+}

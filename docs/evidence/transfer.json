@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-16T04:24:13.733Z",
+  "browser": "Edg/159.0.4402.55",
+  "rawSize": 68801933,
+  "restored": {
+    "chats": 8,
+    "bodies": 8
+  },
+  "read": 8,
+  "ok": true,
+  "putMs": 3643,
+  "readMs": 3341
+}

@@ -1,0 +1,34 @@
+{
+  "name": "gemini-ultimate",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Edge / Chromium 上的本地 Gemini 阅读与整理工具",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "format": "prettier --write \"src/**/*.{js,css}\" \"tools/**/*.mjs\" \"tests/**/*.mjs\"",
+    "format:check": "prettier --check \"src/**/*.{js,css}\" \"tools/**/*.mjs\" \"tests/**/*.mjs\"",
+    "test:files": "node tests/files.mjs && node tests/documents.mjs && node tests/batch-integrity.mjs && node tests/image-sizing.mjs",
+    "test:ui": "node tests/locales.mjs && node tests/popup.mjs && node tests/popup-race.mjs && node tests/browser-lifecycle.mjs && node tests/responsive.mjs",
+    "test:storage": "node tests/library-upgrade.mjs && node tests/transfer.mjs && node tests/history.mjs",
+    "edge": "node tests/regression.mjs",
+    "live": "node tests/live.mjs --enabled",
+    "benchmark": "node tests/bench.mjs",
+    "test:wheel": "node tests/wheel.mjs",
+    "pack": "node tools/build.mjs --pack",
+    "pack:source": "node tools/source-package.mjs",
+    "test:long": "node tests/long-integrity.mjs && node tests/scroll-check.mjs && node tests/restored-layout.mjs && node tests/viewport-recovery.mjs && node tests/reading-anchor.mjs",
+    "evidence:check": "node tools/verify-results.mjs --archived",
+    "evidence:test": "node tests/evidence-integrity.mjs",
+    "verify": "npm run build && npm test && npm run edge"
+  },
+  "devDependencies": {
+    "acorn": "8.19.2",
+    "esbuild": "0.28.2",
+    "prettier": "3.10.3"
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "started": "2026-12-15T14:32:46.649Z",
+  "cycles": 900,
+  "pace": 6000,
+  "sampleEvery": 45,
+  "hash": "2516945e44ddef92fd565d35d4e5e044d88cc5e8730eacf5885c5e8fa788d3dd",
+  "stats": [
+    {
+      "cycle": 0,
+      "seconds": 0.128,
+      "heapMiB": 1.87,
+      "secondMiB": 1.411,
+      "documents": 1,
+      "nodes": 1176,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 668,
+      "work": {
+        "total": 60,
+        "indexed": 1,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 36
+      }
+    },
+    {
+      "cycle": 45,
+      "seconds": 270.684,
+      "heapMiB": 2.637,
+      "secondMiB": 1.763,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 90,
+      "seconds": 541.208,
+      "heapMiB": 2.71,
+      "secondMiB": 1.918,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 135,
+      "seconds": 812.385,
+      "heapMiB": 2.793,
+      "secondMiB": 1.995,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 180,
+      "seconds": 1082.908,
+      "heapMiB": 2.846,
+      "secondMiB": 2.031,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 225,
+      "seconds": 1353.425,
+      "heapMiB": 2.872,
+      "secondMiB": 2.132,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 270,
+      "seconds": 1623.926,
+      "heapMiB": 2.911,
+      "secondMiB": 2.147,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 315,
+      "seconds": 1894.45,
+      "heapMiB": 2.962,
+      "secondMiB": 2.163,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 360,
+      "seconds": 2164.929,
+      "heapMiB": 2.968,
+      "secondMiB": 2.178,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 405,
+      "seconds": 2435.41,
+      "heapMiB": 3,
+      "secondMiB": 2.183,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 450,
+      "seconds": 2705.876,
+      "heapMiB": 3.01,
+      "secondMiB": 2.184,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 495,
+      "seconds": 2977.049,
+      "heapMiB": 3.037,
+      "secondMiB": 2.201,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 540,
+      "seconds": 3247.534,
+      "heapMiB": 3.073,
+      "secondMiB": 2.201,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 585,
+      "seconds": 3518.093,
+      "heapMiB": 3.062,
+      "secondMiB": 2.204,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 630,
+      "seconds": 3788.675,
+      "heapMiB": 3.086,
+      "secondMiB": 2.21,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 675,
+      "seconds": 4059.197,
+      "heapMiB": 3.085,
+      "secondMiB": 2.23,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 720,
+      "seconds": 4329.734,
+      "heapMiB": 3.096,
+      "secondMiB": 2.242,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 765,
+      "seconds": 4600.205,
+      "heapMiB": 3.086,
+      "secondMiB": 2.242,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 810,
+      "seconds": 4870.697,
+      "heapMiB": 3.098,
+      "secondMiB": 2.242,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 855,
+      "seconds": 5141.228,
+      "heapMiB": 3.096,
+      "secondMiB": 2.247,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 900,
+      "seconds": 5411.729,
+      "heapMiB": 3.101,
+      "secondMiB": 2.248,
+      "documents": 1,
+      "nodes": 1178,
+      "jsEventListeners": 143,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 669,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    }
+  ],
+  "epochs": [
+    {
+      "cycle": 24,
+      "ok": true
+    },
+    {
+      "cycle": 48,
+      "ok": true
+    },
+    {
+      "cycle": 72,
+      "ok": true
+    },
+    {
+      "cycle": 96,
+      "ok": true
+    },
+    {
+      "cycle": 120,
+      "ok": true
+    },
+    {
+      "cycle": 144,
+      "ok": true
+    },
+    {
+      "cycle": 168,
+      "ok": true
+    },
+    {
+      "cycle": 192,
+      "ok": true
+    },
+    {
+      "cycle": 216,
+      "ok": true
+    },
+    {
+      "cycle": 240,
+      "ok": true
+    },
+    {
+      "cycle": 264,
+      "ok": true
+    },
+    {
+      "cycle": 288,
+      "ok": true
+    },
+    {
+      "cycle": 312,
+      "ok": true
+    },
+    {
+      "cycle": 336,
+      "ok": true
+    },
+    {
+      "cycle": 360,
+      "ok": true
+    },
+    {
+      "cycle": 384,
+      "ok": true
+    },
+    {
+      "cycle": 408,
+      "ok": true
+    },
+    {
+      "cycle": 432,
+      "ok": true
+    },
+    {
+      "cycle": 456,
+      "ok": true
+    },
+    {
+      "cycle": 480,
+      "ok": true
+    },
+    {
+      "cycle": 504,
+      "ok": true
+    },
+    {
+      "cycle": 528,
+      "ok": true
+    },
+    {
+      "cycle": 552,
+      "ok": true
+    },
+    {
+      "cycle": 576,
+      "ok": true
+    },
+    {
+      "cycle": 600,
+      "ok": true
+    },
+    {
+      "cycle": 624,
+      "ok": true
+    },
+    {
+      "cycle": 648,
+      "ok": true
+    },
+    {
+      "cycle": 672,
+      "ok": true
+    },
+    {
+      "cycle": 696,
+      "ok": true
+    },
+    {
+      "cycle": 720,
+      "ok": true
+    },
+    {
+      "cycle": 744,
+      "ok": true
+    },
+    {
+      "cycle": 768,
+      "ok": true
+    },
+    {
+      "cycle": 792,
+      "ok": true
+    },
+    {
+      "cycle": 816,
+      "ok": true
+    },
+    {
+      "cycle": 840,
+      "ok": true
+    },
+    {
+      "cycle": 864,
+      "ok": true
+    },
+    {
+      "cycle": 888,
+      "ok": true
+    }
+  ],
+  "retained": [
+    {
+      "cycle": 90,
+      "totals": {
+        "synthetic": 0,
+        "native": 3750574,
+        "string": 164800,
+        "object shape": 256060,
+        "code": 1455612,
+        "array": 205488,
+        "number": 564,
+        "symbol": 144,
+        "object": 60160,
+        "closure": 122080,
+        "concatenated string": 4680,
+        "regexp": 240,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 590,
+        "Array": 164,
+        "HTMLSpanElement": 80,
+        "EventTarget": 3,
+        "HTMLDocument": 3,
+        "Promise": 6,
+        "HTMLButtonElement": 19,
+        "Set": 33,
+        "AbortController": 28,
+        "HTMLDivElement": 77,
+        "Map": 15,
+        "ShadowRoot": 5,
+        "CSSStyleSheet": 18,
+        "AbortSignal": 16,
+        "WeakSet": 6,
+        "WeakMap": 7,
+        "ResizeObserver": 3,
+        "MutationObserver": 4,
+        "IntersectionObserver": 4,
+        "EventListener": 154,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    },
+    {
+      "cycle": 450,
+      "totals": {
+        "synthetic": 0,
+        "native": 4073006,
+        "string": 165360,
+        "object shape": 256164,
+        "code": 1726764,
+        "array": 205488,
+        "number": 564,
+        "symbol": 144,
+        "object": 64460,
+        "closure": 122080,
+        "regexp": 240,
+        "concatenated string": 4680,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 601,
+        "Array": 164,
+        "Set": 33,
+        "Promise": 6,
+        "WeakSet": 6,
+        "WeakMap": 7,
+        "Map": 15,
+        "EventTarget": 3,
+        "HTMLDivElement": 73,
+        "HTMLSpanElement": 68,
+        "ResizeObserver": 3,
+        "ShadowRoot": 5,
+        "HTMLDocument": 3,
+        "CSSStyleSheet": 18,
+        "AbortController": 28,
+        "MutationObserver": 4,
+        "HTMLButtonElement": 10,
+        "AbortSignal": 16,
+        "IntersectionObserver": 4,
+        "EventListener": 154,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    },
+    {
+      "cycle": 900,
+      "totals": {
+        "synthetic": 0,
+        "native": 4403022,
+        "string": 164752,
+        "object shape": 256176,
+        "code": 1804492,
+        "array": 205488,
+        "number": 564,
+        "symbol": 144,
+        "object": 62940,
+        "closure": 122080,
+        "regexp": 240,
+        "concatenated string": 4680,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 601,
+        "Array": 164,
+        "Set": 33,
+        "Promise": 6,
+        "WeakSet": 6,
+        "WeakMap": 7,
+        "Map": 15,
+        "HTMLSpanElement": 80,
+        "EventTarget": 3,
+        "HTMLDocument": 3,
+        "HTMLButtonElement": 19,
+        "AbortController": 28,
+        "HTMLDivElement": 77,
+        "ShadowRoot": 5,
+        "CSSStyleSheet": 18,
+        "AbortSignal": 16,
+        "ResizeObserver": 3,
+        "IntersectionObserver": 4,
+        "MutationObserver": 4,
+        "EventListener": 154,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    }
+  ],
+  "browser": "Edg/159.0.4402.55",
+  "durationSeconds": 5412.488,
+  "driftMiB": 0.19,
+  "listenerDiff": 0,
+  "domDiff": 0,
+  "errors": [],
+  "logs": [],
+  "requests": [],
+  "ended": "2026-12-15T16:03:02.915Z"
+}

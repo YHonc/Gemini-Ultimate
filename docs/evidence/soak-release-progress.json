@@ -1,0 +1,481 @@
+{
+  "started": "2026-12-16T04:17:08.044Z",
+  "build": {
+    "capture.js": "eb2298f19b69ca4793490b8a987029277a8db352f358a0b51e8310b9bc853f46",
+    "content.js": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+    "locale-en.js": "3af659e053914876dea6375b4cd3bae7de03e03a54887707c7e6ab1e57ef53ce",
+    "locale-zh-TW.js": "da117bf2a0b410933debba17a89783a493cda32aff6455f011432da964c35be7",
+    "manifest.json": "4da2b0e6dce074945c810d76f0a411e004423da4e5f5929b6aaef529ee2fb2f5",
+    "panel.js": "70e63fbc9a52309bada627e33408e412eb36626a9621be55e01bfbd7adb5d04f",
+    "popup.html": "3d1eb60e4763f6574e0af15263be71fe69beae3bd8498e2e3c70efe873b3b402",
+    "popup.js": "c3ac89bc7f2da2d195d69d7ee9d428887c03e05943b4cc90bc79b86068afe201",
+    "preview.html": "786270cd04f96c7aa71f7607c447effd73bd0f6979ca91aab4e928f59b970188",
+    "preview.js": "e450f987c174072a46b95b2130a85d24415d2e01b38fc8e2ac8fd1f6e73c99c2",
+    "settings.html": "d120702ad71050c4de25f9e729c09458bbc45c3971f279a1f119ca91fcbbfece",
+    "settings.js": "a5d8618fee92b695426f3e0edf61ef71dbfb9e3cb5edd8d3dd338dab04f621f6",
+    "worker.js": "bb6b7e3df4c54b2b00ce52456ffc7d93150fcf28ac843c2d7e1fb485be412aec",
+    "icon/128.png": "1f6e0238f00edabecc7772bb78b83e1005bd737c58c15ff9f128999a0d79aeab",
+    "icon/16.png": "b397093ce540b08052eae9200ed49201d638460a14ed3c027892249cf58c32af",
+    "icon/32.png": "364667cedbc9749f23709bdad5d70bb29fe7d7b9db050321ba4c1a8ebcf03a1a",
+    "icon/48.png": "7d9d385e66a2626860f84aebf96d10c9c0fded71967f6c29d4b8a38f11bf70ec"
+  },
+  "cycles": 300,
+  "pace": 3000,
+  "reading": true,
+  "progressChecks": 60,
+  "sampleEvery": 30,
+  "hash": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "stats": [
+    {
+      "cycle": 0,
+      "seconds": 0.174,
+      "heapMiB": 2.241,
+      "secondMiB": 1.698,
+      "documents": 1,
+      "nodes": 1277,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 705,
+      "work": {
+        "total": 60,
+        "indexed": 1,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 36
+      }
+    },
+    {
+      "cycle": 30,
+      "seconds": 90.81,
+      "heapMiB": 3.182,
+      "secondMiB": 2.139,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 60,
+      "seconds": 181.311,
+      "heapMiB": 3.376,
+      "secondMiB": 2.276,
+      "documents": 1,
+      "nodes": 1338,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 90,
+      "seconds": 272.677,
+      "heapMiB": 3.425,
+      "secondMiB": 2.404,
+      "documents": 1,
+      "nodes": 1338,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 120,
+      "seconds": 363.254,
+      "heapMiB": 3.916,
+      "secondMiB": 2.531,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 150,
+      "seconds": 453.749,
+      "heapMiB": 3.567,
+      "secondMiB": 2.54,
+      "documents": 1,
+      "nodes": 1338,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 180,
+      "seconds": 544.838,
+      "heapMiB": 3.652,
+      "secondMiB": 2.594,
+      "documents": 1,
+      "nodes": 1338,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 210,
+      "seconds": 635.41,
+      "heapMiB": 3.657,
+      "secondMiB": 2.653,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 240,
+      "seconds": 725.864,
+      "heapMiB": 4.091,
+      "secondMiB": 2.725,
+      "documents": 1,
+      "nodes": 1338,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 270,
+      "seconds": 816.43,
+      "heapMiB": 3.707,
+      "secondMiB": 2.724,
+      "documents": 1,
+      "nodes": 1338,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 300,
+      "seconds": 907.006,
+      "heapMiB": 3.752,
+      "secondMiB": 2.727,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    }
+  ],
+  "epochs": [
+    {
+      "cycle": 24,
+      "ok": true
+    },
+    {
+      "cycle": 48,
+      "ok": true
+    },
+    {
+      "cycle": 72,
+      "ok": true
+    },
+    {
+      "cycle": 96,
+      "ok": true
+    },
+    {
+      "cycle": 120,
+      "ok": true
+    },
+    {
+      "cycle": 144,
+      "ok": true
+    },
+    {
+      "cycle": 168,
+      "ok": true
+    },
+    {
+      "cycle": 192,
+      "ok": true
+    },
+    {
+      "cycle": 216,
+      "ok": true
+    },
+    {
+      "cycle": 240,
+      "ok": true
+    },
+    {
+      "cycle": 264,
+      "ok": true
+    },
+    {
+      "cycle": 288,
+      "ok": true
+    }
+  ],
+  "retained": [
+    {
+      "cycle": 60,
+      "totals": {
+        "synthetic": 0,
+        "native": 4444522,
+        "string": 201716,
+        "object shape": 267900,
+        "code": 2043976,
+        "array": 216912,
+        "number": 1452,
+        "symbol": 144,
+        "object": 73256,
+        "closure": 131460,
+        "concatenated string": 5260,
+        "regexp": 1320,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 759,
+        "Array": 253,
+        "HTMLSpanElement": 89,
+        "HTMLDivElement": 82,
+        "Promise": 6,
+        "EventTarget": 3,
+        "Set": 43,
+        "WeakSet": 7,
+        "WeakMap": 9,
+        "Map": 19,
+        "HTMLDocument": 3,
+        "CSSStyleSheet": 29,
+        "ResizeObserver": 9,
+        "AbortController": 34,
+        "ShadowRoot": 25,
+        "IntersectionObserver": 6,
+        "HTMLButtonElement": 7,
+        "MutationObserver": 6,
+        "AbortSignal": 18,
+        "EventListener": 209,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    },
+    {
+      "cycle": 150,
+      "totals": {
+        "synthetic": 0,
+        "native": 4661047,
+        "string": 198788,
+        "object shape": 268264,
+        "code": 2208160,
+        "array": 216912,
+        "number": 1452,
+        "symbol": 144,
+        "object": 78104,
+        "closure": 131460,
+        "concatenated string": 5280,
+        "regexp": 1320,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 780,
+        "Array": 254,
+        "Set": 43,
+        "Promise": 6,
+        "WeakSet": 7,
+        "WeakMap": 9,
+        "Map": 19,
+        "EventTarget": 3,
+        "HTMLDocument": 3,
+        "AbortController": 34,
+        "HTMLDivElement": 75,
+        "HTMLButtonElement": 7,
+        "ShadowRoot": 25,
+        "MutationObserver": 6,
+        "IntersectionObserver": 6,
+        "CSSStyleSheet": 29,
+        "AbortSignal": 18,
+        "HTMLSpanElement": 70,
+        "ResizeObserver": 9,
+        "EventListener": 209,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    },
+    {
+      "cycle": 300,
+      "totals": {
+        "synthetic": 0,
+        "native": 4897112,
+        "string": 199708,
+        "object shape": 268228,
+        "code": 2385848,
+        "array": 218808,
+        "number": 1440,
+        "symbol": 144,
+        "object": 65256,
+        "closure": 131460,
+        "concatenated string": 5280,
+        "sliced string": 580,
+        "regexp": 1320
+      },
+      "tracked": {
+        "Object": 777,
+        "Array": 254,
+        "Set": 43,
+        "Promise": 6,
+        "WeakSet": 7,
+        "WeakMap": 9,
+        "Map": 19,
+        "HTMLDivElement": 72,
+        "HTMLDocument": 3,
+        "AbortController": 34,
+        "EventTarget": 3,
+        "HTMLButtonElement": 7,
+        "ShadowRoot": 21,
+        "IntersectionObserver": 6,
+        "MutationObserver": 6,
+        "CSSStyleSheet": 29,
+        "ResizeObserver": 9,
+        "HTMLSpanElement": 64,
+        "AbortSignal": 18,
+        "EventListener": 209,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    }
+  ],
+  "browser": "Edg/159.0.4402.55",
+  "durationSeconds": 907.614,
+  "driftMiB": 0.231,
+  "listenerDiff": 0,
+  "domDiff": -5.5,
+  "errors": [],
+  "logs": [],
+  "requests": [],
+  "ended": "2026-12-16T04:32:20.498Z"
+}

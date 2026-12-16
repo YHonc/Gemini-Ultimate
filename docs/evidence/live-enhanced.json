@@ -1,0 +1,82 @@
+{
+  "time": "2026-12-16T04:22:38.529Z",
+  "browser": "Edg/159.0.4402.55",
+  "enabled": true,
+  "headless": true,
+  "viewport": "1440 × 960",
+  "pages": [
+    {
+      "route": "app",
+      "readyMs": 3041.61,
+      "path": "/app",
+      "nodes": 540,
+      "messages": 0,
+      "answerBodies": 0,
+      "tables": 0,
+      "formulas": 0,
+      "code": 0,
+      "editor": 1,
+      "model": "自动",
+      "gu": 1,
+      "longTasks": 8,
+      "blockingMs": 607,
+      "paints": {
+        "first-paint": 1456,
+        "first-contentful-paint": 1840
+      },
+      "heapMiB": 83.72,
+      "taskMs": 1967.41,
+      "styleMs": 116.95,
+      "layoutMs": 148.67,
+      "pageErrors": 0
+    },
+    {
+      "route": "public-math",
+      "readyMs": 6096.16,
+      "path": "public-math",
+      "nodes": 26747,
+      "messages": 1,
+      "answerBodies": 1,
+      "tables": 1,
+      "formulas": 1090,
+      "code": 0,
+      "editor": 0,
+      "gu": 1,
+      "longTasks": 9,
+      "blockingMs": 3563,
+      "paints": {
+        "first-paint": 816,
+        "first-contentful-paint": 1124
+      },
+      "heapMiB": 72.38,
+      "taskMs": 5030.47,
+      "styleMs": 1578.24,
+      "layoutMs": 532.29,
+      "pageErrors": 0
+    },
+    {
+      "route": "public-code",
+      "readyMs": 2412.38,
+      "path": "public-code",
+      "nodes": 693,
+      "messages": 1,
+      "answerBodies": 1,
+      "tables": 0,
+      "formulas": 6,
+      "code": 2,
+      "editor": 0,
+      "gu": 1,
+      "longTasks": 4,
+      "blockingMs": 554,
+      "paints": {
+        "first-paint": 584,
+        "first-contentful-paint": 616
+      },
+      "heapMiB": 60.64,
+      "taskMs": 1387.77,
+      "styleMs": 61.72,
+      "layoutMs": 144.62,
+      "pageErrors": 0
+    }
+  ]
+}

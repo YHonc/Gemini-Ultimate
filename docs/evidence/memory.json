@@ -1,0 +1,1326 @@
+{
+  "created": "2026-12-16T05:34:46.007Z",
+  "profile": "fresh per variant, no settings tab",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13500HX",
+  "logical": 20,
+  "memoryGiB": 15.73,
+  "count": 100,
+  "rounds": 3,
+  "waitFor": 47,
+  "sha256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "samples": [
+    {
+      "variant": "native",
+      "round": 1,
+      "active": {
+        "atSec": 6.77,
+        "workerActive": false,
+        "totalMiB": 466.85,
+        "processCount": 16,
+        "renderers": 10,
+        "renderAllMiB": 248.81,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 58.71,
+        "pageWorkingSetMiB": 99.42,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "renderer": 248.81,
+          "browser": 58.8,
+          "entity_extraction_service.mojom.Extractor": 7.87,
+          "network.mojom.NetworkService": 11,
+          "tracing.mojom.TracingService": 9.55,
+          "GPU": 123.63,
+          "storage.mojom.StorageService": 7.19
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40225,
+        "cpuMs": 400.16,
+        "pctOfMachine": 0.05
+      },
+      "idle": {
+        "atSec": 47.65,
+        "workerActive": false,
+        "totalMiB": 303.64,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 92.69,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.05,
+        "pageWorkingSetMiB": 100.68,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "browser": 58.77,
+          "network.mojom.NetworkService": 10.97,
+          "renderer": 92.69,
+          "tracing.mojom.TracingService": 9.38,
+          "GPU": 123.59,
+          "storage.mojom.StorageService": 8.23
+        }
+      },
+      "afterGC": {
+        "atSec": 48.72,
+        "workerActive": false,
+        "totalMiB": 303.65,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 92.71,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.07,
+        "pageWorkingSetMiB": 100.74,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "browser": 58.77,
+          "network.mojom.NetworkService": 10.97,
+          "renderer": 92.71,
+          "tracing.mojom.TracingService": 9.38,
+          "GPU": 123.59,
+          "storage.mojom.StorageService": 8.23
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "round": 1,
+      "active": {
+        "atSec": 6.65,
+        "workerActive": true,
+        "totalMiB": 562.98,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 315.27,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 100.96,
+        "pageWorkingSetMiB": 152.37,
+        "pageJSHeapMiB": 3.72,
+        "dom": {
+          "documents": 4,
+          "nodes": 18345,
+          "jsEventListeners": 146
+        },
+        "processBreakdown": {
+          "renderer": 315.27,
+          "browser": 61.75,
+          "GPU": 151.15,
+          "tracing.mojom.TracingService": 8.37,
+          "entity_extraction_service.mojom.Extractor": 7.86,
+          "storage.mojom.StorageService": 7.2,
+          "network.mojom.NetworkService": 11.37
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40339,
+        "cpuMs": 595.94,
+        "pctOfMachine": 0.07
+      },
+      "idle": {
+        "atSec": 47.62,
+        "workerActive": false,
+        "totalMiB": 330.28,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 121.72,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.67,
+        "pageWorkingSetMiB": 141.04,
+        "pageJSHeapMiB": 2.09,
+        "dom": {
+          "documents": 1,
+          "nodes": 17905,
+          "jsEventListeners": 141
+        },
+        "processBreakdown": {
+          "renderer": 121.72,
+          "browser": 59.11,
+          "GPU": 122.7,
+          "tracing.mojom.TracingService": 8.18,
+          "storage.mojom.StorageService": 7.25,
+          "network.mojom.NetworkService": 11.32
+        }
+      },
+      "afterGC": {
+        "atSec": 48.38,
+        "workerActive": false,
+        "totalMiB": 330.39,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 121.83,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.79,
+        "pageWorkingSetMiB": 141.32,
+        "pageJSHeapMiB": 2.07,
+        "dom": {
+          "documents": 1,
+          "nodes": 17905,
+          "jsEventListeners": 141
+        },
+        "processBreakdown": {
+          "renderer": 121.83,
+          "browser": 59.11,
+          "GPU": 122.7,
+          "tracing.mojom.TracingService": 8.18,
+          "storage.mojom.StorageService": 7.25,
+          "network.mojom.NetworkService": 11.32
+        }
+      },
+      "woken": true,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "round": 1,
+      "active": {
+        "atSec": 6.94,
+        "workerActive": true,
+        "totalMiB": 561.13,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 319.08,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 97.34,
+        "pageWorkingSetMiB": 148.23,
+        "pageJSHeapMiB": 3.3,
+        "dom": {
+          "documents": 4,
+          "nodes": 18543,
+          "jsEventListeners": 166
+        },
+        "processBreakdown": {
+          "browser": 62.57,
+          "renderer": 319.08,
+          "network.mojom.NetworkService": 10.98,
+          "storage.mojom.StorageService": 7.15,
+          "entity_extraction_service.mojom.Extractor": 7.86,
+          "tracing.mojom.TracingService": 8.38,
+          "GPU": 145.12
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40072,
+        "cpuMs": 524.18,
+        "pctOfMachine": 0.07
+      },
+      "idle": {
+        "atSec": 47.81,
+        "workerActive": false,
+        "totalMiB": 313.63,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 120.71,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.01,
+        "pageWorkingSetMiB": 140.21,
+        "pageJSHeapMiB": 2.15,
+        "dom": {
+          "documents": 1,
+          "nodes": 18105,
+          "jsEventListeners": 162
+        },
+        "processBreakdown": {
+          "browser": 60.17,
+          "renderer": 120.71,
+          "network.mojom.NetworkService": 10.92,
+          "storage.mojom.StorageService": 7.18,
+          "tracing.mojom.TracingService": 8.33,
+          "GPU": 106.32
+        }
+      },
+      "afterGC": {
+        "atSec": 48.71,
+        "workerActive": false,
+        "totalMiB": 313.76,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 120.85,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.14,
+        "pageWorkingSetMiB": 140.36,
+        "pageJSHeapMiB": 2.12,
+        "dom": {
+          "documents": 1,
+          "nodes": 18105,
+          "jsEventListeners": 162
+        },
+        "processBreakdown": {
+          "browser": 60.17,
+          "renderer": 120.85,
+          "network.mojom.NetworkService": 10.92,
+          "storage.mojom.StorageService": 7.18,
+          "tracing.mojom.TracingService": 8.33,
+          "GPU": 106.32
+        }
+      },
+      "woken": true,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "basic",
+      "round": 1,
+      "active": {
+        "atSec": 6.91,
+        "workerActive": true,
+        "totalMiB": 522.58,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 285.12,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 63.62,
+        "pageWorkingSetMiB": 109.38,
+        "pageJSHeapMiB": 1.82,
+        "dom": {
+          "documents": 4,
+          "nodes": 17849,
+          "jsEventListeners": 84
+        },
+        "processBreakdown": {
+          "renderer": 285.12,
+          "network.mojom.NetworkService": 11.01,
+          "entity_extraction_service.mojom.Extractor": 7.89,
+          "storage.mojom.StorageService": 8.2,
+          "GPU": 142.95,
+          "tracing.mojom.TracingService": 8.37,
+          "browser": 59.05
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40099,
+        "cpuMs": 462.57,
+        "pctOfMachine": 0.06
+      },
+      "idle": {
+        "atSec": 47.75,
+        "workerActive": false,
+        "totalMiB": 284.68,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 95.99,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 61.21,
+        "pageWorkingSetMiB": 109.11,
+        "pageJSHeapMiB": 1.4,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 81
+        },
+        "processBreakdown": {
+          "network.mojom.NetworkService": 10.99,
+          "storage.mojom.StorageService": 8.23,
+          "renderer": 95.99,
+          "GPU": 102.03,
+          "tracing.mojom.TracingService": 8.32,
+          "browser": 59.13
+        }
+      },
+      "afterGC": {
+        "atSec": 48.55,
+        "workerActive": false,
+        "totalMiB": 284.68,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 95.99,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 61.21,
+        "pageWorkingSetMiB": 109.52,
+        "pageJSHeapMiB": 1.38,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 81
+        },
+        "processBreakdown": {
+          "network.mojom.NetworkService": 10.99,
+          "storage.mojom.StorageService": 8.23,
+          "renderer": 95.99,
+          "GPU": 102.03,
+          "tracing.mojom.TracingService": 8.32,
+          "browser": 59.13
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "performance",
+      "round": 1,
+      "active": {
+        "atSec": 7.04,
+        "workerActive": true,
+        "totalMiB": 516.43,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 276.49,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 64.64,
+        "pageWorkingSetMiB": 111.23,
+        "pageJSHeapMiB": 1.91,
+        "dom": {
+          "documents": 4,
+          "nodes": 17849,
+          "jsEventListeners": 96
+        },
+        "processBreakdown": {
+          "renderer": 276.49,
+          "tracing.mojom.TracingService": 8.57,
+          "storage.mojom.StorageService": 7.21,
+          "network.mojom.NetworkService": 11,
+          "entity_extraction_service.mojom.Extractor": 8.3,
+          "browser": 58.09,
+          "GPU": 146.78
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 39968,
+        "cpuMs": 474.59,
+        "pctOfMachine": 0.06
+      },
+      "idle": {
+        "atSec": 47.99,
+        "workerActive": false,
+        "totalMiB": 287.11,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 96.6,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.74,
+        "pageWorkingSetMiB": 111.52,
+        "pageJSHeapMiB": 1.46,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 93
+        },
+        "processBreakdown": {
+          "tracing.mojom.TracingService": 8.39,
+          "storage.mojom.StorageService": 7.23,
+          "renderer": 96.6,
+          "network.mojom.NetworkService": 10.95,
+          "browser": 58.08,
+          "GPU": 105.86
+        }
+      },
+      "afterGC": {
+        "atSec": 48.94,
+        "workerActive": false,
+        "totalMiB": 287.17,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 96.65,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.8,
+        "pageWorkingSetMiB": 111.78,
+        "pageJSHeapMiB": 1.44,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 93
+        },
+        "processBreakdown": {
+          "tracing.mojom.TracingService": 8.39,
+          "storage.mojom.StorageService": 7.23,
+          "renderer": 96.65,
+          "network.mojom.NetworkService": 10.95,
+          "browser": 58.08,
+          "GPU": 105.86
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "round": 2,
+      "active": {
+        "atSec": 7,
+        "workerActive": true,
+        "totalMiB": 569.68,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 320.99,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 100.18,
+        "pageWorkingSetMiB": 151.76,
+        "pageJSHeapMiB": 3.05,
+        "dom": {
+          "documents": 4,
+          "nodes": 18345,
+          "jsEventListeners": 146
+        },
+        "processBreakdown": {
+          "renderer": 320.99,
+          "browser": 61.89,
+          "entity_extraction_service.mojom.Extractor": 7.91,
+          "network.mojom.NetworkService": 11.02,
+          "GPU": 152.16,
+          "storage.mojom.StorageService": 7.22,
+          "tracing.mojom.TracingService": 8.5
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40003,
+        "cpuMs": 618.35,
+        "pctOfMachine": 0.08
+      },
+      "idle": {
+        "atSec": 47.67,
+        "workerActive": false,
+        "totalMiB": 335.86,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 124.28,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.87,
+        "pageWorkingSetMiB": 141.28,
+        "pageJSHeapMiB": 2.06,
+        "dom": {
+          "documents": 1,
+          "nodes": 17905,
+          "jsEventListeners": 141
+        },
+        "processBreakdown": {
+          "browser": 59.35,
+          "renderer": 124.28,
+          "network.mojom.NetworkService": 10.98,
+          "GPU": 125.73,
+          "storage.mojom.StorageService": 7.25,
+          "tracing.mojom.TracingService": 8.28
+        }
+      },
+      "afterGC": {
+        "atSec": 48.54,
+        "workerActive": false,
+        "totalMiB": 335.95,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 124.36,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.95,
+        "pageWorkingSetMiB": 141.54,
+        "pageJSHeapMiB": 2.04,
+        "dom": {
+          "documents": 1,
+          "nodes": 17905,
+          "jsEventListeners": 141
+        },
+        "processBreakdown": {
+          "browser": 59.35,
+          "renderer": 124.36,
+          "network.mojom.NetworkService": 10.98,
+          "GPU": 125.73,
+          "storage.mojom.StorageService": 7.25,
+          "tracing.mojom.TracingService": 8.28
+        }
+      },
+      "woken": true,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "round": 2,
+      "active": {
+        "atSec": 6.78,
+        "workerActive": true,
+        "totalMiB": 577.07,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 329.72,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 98.3,
+        "pageWorkingSetMiB": 148.63,
+        "pageJSHeapMiB": 3.64,
+        "dom": {
+          "documents": 4,
+          "nodes": 18543,
+          "jsEventListeners": 166
+        },
+        "processBreakdown": {
+          "renderer": 329.72,
+          "network.mojom.NetworkService": 11.08,
+          "storage.mojom.StorageService": 7.2,
+          "GPU": 150.16,
+          "browser": 61.79,
+          "entity_extraction_service.mojom.Extractor": 7.83,
+          "tracing.mojom.TracingService": 9.3
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40224,
+        "cpuMs": 549.24,
+        "pctOfMachine": 0.07
+      },
+      "idle": {
+        "atSec": 47.7,
+        "workerActive": false,
+        "totalMiB": 322.15,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 125.94,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 86.84,
+        "pageWorkingSetMiB": 139.75,
+        "pageJSHeapMiB": 2.18,
+        "dom": {
+          "documents": 1,
+          "nodes": 18105,
+          "jsEventListeners": 162
+        },
+        "processBreakdown": {
+          "renderer": 125.94,
+          "network.mojom.NetworkService": 10.96,
+          "storage.mojom.StorageService": 7.23,
+          "GPU": 109.7,
+          "browser": 59.07,
+          "tracing.mojom.TracingService": 9.25
+        }
+      },
+      "afterGC": {
+        "atSec": 48.55,
+        "workerActive": false,
+        "totalMiB": 322.28,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 126.07,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 86.97,
+        "pageWorkingSetMiB": 139.89,
+        "pageJSHeapMiB": 2.16,
+        "dom": {
+          "documents": 1,
+          "nodes": 18105,
+          "jsEventListeners": 162
+        },
+        "processBreakdown": {
+          "renderer": 126.07,
+          "network.mojom.NetworkService": 10.96,
+          "storage.mojom.StorageService": 7.23,
+          "GPU": 109.7,
+          "browser": 59.07,
+          "tracing.mojom.TracingService": 9.25
+        }
+      },
+      "woken": true,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "basic",
+      "round": 2,
+      "active": {
+        "atSec": 6.8,
+        "workerActive": true,
+        "totalMiB": 520.68,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 281.33,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 63.72,
+        "pageWorkingSetMiB": 109.63,
+        "pageJSHeapMiB": 1.81,
+        "dom": {
+          "documents": 4,
+          "nodes": 17849,
+          "jsEventListeners": 83
+        },
+        "processBreakdown": {
+          "renderer": 281.33,
+          "browser": 57.62,
+          "storage.mojom.StorageService": 7.2,
+          "GPU": 147.11,
+          "entity_extraction_service.mojom.Extractor": 7.88,
+          "network.mojom.NetworkService": 10.93,
+          "tracing.mojom.TracingService": 8.61
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40205,
+        "cpuMs": 504.25,
+        "pctOfMachine": 0.06
+      },
+      "idle": {
+        "atSec": 48.03,
+        "workerActive": false,
+        "totalMiB": 280.65,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 97.79,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 61.24,
+        "pageWorkingSetMiB": 109.8,
+        "pageJSHeapMiB": 1.4,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 81
+        },
+        "processBreakdown": {
+          "renderer": 97.79,
+          "browser": 57.94,
+          "storage.mojom.StorageService": 7.24,
+          "GPU": 98.52,
+          "network.mojom.NetworkService": 10.93,
+          "tracing.mojom.TracingService": 8.24
+        }
+      },
+      "afterGC": {
+        "atSec": 49.48,
+        "workerActive": false,
+        "totalMiB": 280.72,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 97.85,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 61.3,
+        "pageWorkingSetMiB": 109.91,
+        "pageJSHeapMiB": 1.38,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 81
+        },
+        "processBreakdown": {
+          "renderer": 97.85,
+          "browser": 57.94,
+          "storage.mojom.StorageService": 7.24,
+          "GPU": 98.52,
+          "network.mojom.NetworkService": 10.93,
+          "tracing.mojom.TracingService": 8.24
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "performance",
+      "round": 2,
+      "active": {
+        "atSec": 10.91,
+        "workerActive": true,
+        "totalMiB": 516.62,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 274.36,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.33,
+        "pageWorkingSetMiB": 109.2,
+        "pageJSHeapMiB": 1.9,
+        "dom": {
+          "documents": 4,
+          "nodes": 17849,
+          "jsEventListeners": 95
+        },
+        "processBreakdown": {
+          "renderer": 274.36,
+          "GPU": 149.52,
+          "storage.mojom.StorageService": 7.23,
+          "network.mojom.NetworkService": 10.99,
+          "browser": 58.3,
+          "tracing.mojom.TracingService": 8.35,
+          "entity_extraction_service.mojom.Extractor": 7.87
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 36095,
+        "cpuMs": 443.54,
+        "pctOfMachine": 0.06
+      },
+      "idle": {
+        "atSec": 47.48,
+        "workerActive": false,
+        "totalMiB": 289.07,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 97.44,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.24,
+        "pageWorkingSetMiB": 111.06,
+        "pageJSHeapMiB": 1.46,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 93
+        },
+        "processBreakdown": {
+          "GPU": 106.64,
+          "renderer": 97.44,
+          "storage.mojom.StorageService": 7.27,
+          "network.mojom.NetworkService": 10.97,
+          "browser": 58.57,
+          "tracing.mojom.TracingService": 8.18
+        }
+      },
+      "afterGC": {
+        "atSec": 48.17,
+        "workerActive": false,
+        "totalMiB": 289.14,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 97.51,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.31,
+        "pageWorkingSetMiB": 111.16,
+        "pageJSHeapMiB": 1.43,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 93
+        },
+        "processBreakdown": {
+          "GPU": 106.64,
+          "renderer": 97.51,
+          "storage.mojom.StorageService": 7.27,
+          "network.mojom.NetworkService": 10.97,
+          "browser": 58.57,
+          "tracing.mojom.TracingService": 8.18
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "round": 2,
+      "active": {
+        "atSec": 6.51,
+        "workerActive": false,
+        "totalMiB": 462.1,
+        "processCount": 16,
+        "renderers": 10,
+        "renderAllMiB": 245.78,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.31,
+        "pageWorkingSetMiB": 99.86,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "renderer": 245.78,
+          "network.mojom.NetworkService": 10.91,
+          "entity_extraction_service.mojom.Extractor": 7.86,
+          "storage.mojom.StorageService": 8.16,
+          "browser": 57.56,
+          "GPU": 123.38,
+          "tracing.mojom.TracingService": 8.45
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40493,
+        "cpuMs": 455.05,
+        "pctOfMachine": 0.06
+      },
+      "idle": {
+        "atSec": 47.52,
+        "workerActive": false,
+        "totalMiB": 304.45,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 96.23,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.77,
+        "pageWorkingSetMiB": 101.38,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "renderer": 96.23,
+          "network.mojom.NetworkService": 10.79,
+          "storage.mojom.StorageService": 8.18,
+          "browser": 57.46,
+          "GPU": 123.39,
+          "tracing.mojom.TracingService": 8.39
+        }
+      },
+      "afterGC": {
+        "atSec": 48.1,
+        "workerActive": false,
+        "totalMiB": 304.5,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 96.29,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.82,
+        "pageWorkingSetMiB": 101.45,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "renderer": 96.29,
+          "network.mojom.NetworkService": 10.79,
+          "storage.mojom.StorageService": 8.18,
+          "browser": 57.46,
+          "GPU": 123.39,
+          "tracing.mojom.TracingService": 8.39
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "common",
+      "round": 3,
+      "active": {
+        "atSec": 6.57,
+        "workerActive": true,
+        "totalMiB": 563.98,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 318.38,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 97.54,
+        "pageWorkingSetMiB": 148.71,
+        "pageJSHeapMiB": 3.12,
+        "dom": {
+          "documents": 4,
+          "nodes": 18545,
+          "jsEventListeners": 167
+        },
+        "processBreakdown": {
+          "renderer": 318.38,
+          "GPU": 149.63,
+          "storage.mojom.StorageService": 7.18,
+          "entity_extraction_service.mojom.Extractor": 7.92,
+          "tracing.mojom.TracingService": 8.49,
+          "browser": 61.35,
+          "network.mojom.NetworkService": 11.04
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40426,
+        "cpuMs": 592.99,
+        "pctOfMachine": 0.07
+      },
+      "idle": {
+        "atSec": 47.49,
+        "workerActive": false,
+        "totalMiB": 301.33,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 113.96,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 80.32,
+        "pageWorkingSetMiB": 133.98,
+        "pageJSHeapMiB": 2.16,
+        "dom": {
+          "documents": 1,
+          "nodes": 18105,
+          "jsEventListeners": 162
+        },
+        "processBreakdown": {
+          "GPU": 101.84,
+          "storage.mojom.StorageService": 7.22,
+          "renderer": 113.96,
+          "tracing.mojom.TracingService": 8.3,
+          "browser": 59.04,
+          "network.mojom.NetworkService": 10.96
+        }
+      },
+      "afterGC": {
+        "atSec": 48.17,
+        "workerActive": false,
+        "totalMiB": 301.16,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 113.79,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 80.14,
+        "pageWorkingSetMiB": 133.85,
+        "pageJSHeapMiB": 2.14,
+        "dom": {
+          "documents": 1,
+          "nodes": 18105,
+          "jsEventListeners": 162
+        },
+        "processBreakdown": {
+          "GPU": 101.84,
+          "storage.mojom.StorageService": 7.22,
+          "renderer": 113.79,
+          "tracing.mojom.TracingService": 8.3,
+          "browser": 59.04,
+          "network.mojom.NetworkService": 10.96
+        }
+      },
+      "woken": true,
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "basic",
+      "round": 3,
+      "active": {
+        "atSec": 6.53,
+        "workerActive": true,
+        "totalMiB": 518.02,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 271.31,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 64.26,
+        "pageWorkingSetMiB": 110.76,
+        "pageJSHeapMiB": 1.82,
+        "dom": {
+          "documents": 4,
+          "nodes": 17849,
+          "jsEventListeners": 84
+        },
+        "processBreakdown": {
+          "entity_extraction_service.mojom.Extractor": 7.91,
+          "renderer": 271.31,
+          "network.mojom.NetworkService": 10.95,
+          "browser": 58.46,
+          "tracing.mojom.TracingService": 8.65,
+          "GPU": 152.52,
+          "storage.mojom.StorageService": 8.22
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40468,
+        "cpuMs": 663.44,
+        "pctOfMachine": 0.08
+      },
+      "idle": {
+        "atSec": 47.49,
+        "workerActive": false,
+        "totalMiB": 284.68,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 95.07,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 61.28,
+        "pageWorkingSetMiB": 109.21,
+        "pageJSHeapMiB": 1.4,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 81
+        },
+        "processBreakdown": {
+          "network.mojom.NetworkService": 10.93,
+          "browser": 58.58,
+          "renderer": 95.07,
+          "tracing.mojom.TracingService": 8.42,
+          "GPU": 103.43,
+          "storage.mojom.StorageService": 8.25
+        }
+      },
+      "afterGC": {
+        "atSec": 48.08,
+        "workerActive": false,
+        "totalMiB": 284.74,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 95.14,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 61.34,
+        "pageWorkingSetMiB": 109.73,
+        "pageJSHeapMiB": 1.38,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 81
+        },
+        "processBreakdown": {
+          "network.mojom.NetworkService": 10.93,
+          "browser": 58.58,
+          "renderer": 95.14,
+          "tracing.mojom.TracingService": 8.42,
+          "GPU": 103.43,
+          "storage.mojom.StorageService": 8.25
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "performance",
+      "round": 3,
+      "active": {
+        "atSec": 6.51,
+        "workerActive": true,
+        "totalMiB": 518.88,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 274.03,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 64.48,
+        "pageWorkingSetMiB": 110.89,
+        "pageJSHeapMiB": 1.91,
+        "dom": {
+          "documents": 4,
+          "nodes": 17849,
+          "jsEventListeners": 96
+        },
+        "processBreakdown": {
+          "renderer": 274.03,
+          "storage.mojom.StorageService": 7.21,
+          "browser": 58.65,
+          "GPU": 151.61,
+          "network.mojom.NetworkService": 11.07,
+          "entity_extraction_service.mojom.Extractor": 7.86,
+          "tracing.mojom.TracingService": 8.45
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40500,
+        "cpuMs": 596.61,
+        "pctOfMachine": 0.07
+      },
+      "idle": {
+        "atSec": 47.53,
+        "workerActive": false,
+        "totalMiB": 291.45,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 96.15,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.37,
+        "pageWorkingSetMiB": 111.21,
+        "pageJSHeapMiB": 1.46,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 93
+        },
+        "processBreakdown": {
+          "renderer": 96.15,
+          "storage.mojom.StorageService": 7.25,
+          "browser": 58.68,
+          "GPU": 110.11,
+          "network.mojom.NetworkService": 11.01,
+          "tracing.mojom.TracingService": 8.25
+        }
+      },
+      "afterGC": {
+        "atSec": 48.14,
+        "workerActive": false,
+        "totalMiB": 291.45,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 96.15,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 62.37,
+        "pageWorkingSetMiB": 111.25,
+        "pageJSHeapMiB": 1.44,
+        "dom": {
+          "documents": 1,
+          "nodes": 17433,
+          "jsEventListeners": 93
+        },
+        "processBreakdown": {
+          "renderer": 96.15,
+          "storage.mojom.StorageService": 7.25,
+          "browser": 58.68,
+          "GPU": 110.11,
+          "network.mojom.NetworkService": 11.01,
+          "tracing.mojom.TracingService": 8.25
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "native",
+      "round": 3,
+      "active": {
+        "atSec": 6.53,
+        "workerActive": false,
+        "totalMiB": 459.13,
+        "processCount": 16,
+        "renderers": 10,
+        "renderAllMiB": 244.51,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 58.63,
+        "pageWorkingSetMiB": 99.26,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "renderer": 244.51,
+          "tracing.mojom.TracingService": 8.36,
+          "storage.mojom.StorageService": 7.2,
+          "network.mojom.NetworkService": 10.92,
+          "GPU": 123.81,
+          "browser": 56.45,
+          "entity_extraction_service.mojom.Extractor": 7.88
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40469,
+        "cpuMs": 546.7,
+        "pctOfMachine": 0.07
+      },
+      "idle": {
+        "atSec": 47.47,
+        "workerActive": false,
+        "totalMiB": 299.72,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 93.09,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.38,
+        "pageWorkingSetMiB": 101.04,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "tracing.mojom.TracingService": 8.18,
+          "storage.mojom.StorageService": 7.23,
+          "network.mojom.NetworkService": 10.84,
+          "renderer": 93.09,
+          "GPU": 123.78,
+          "browser": 56.6
+        }
+      },
+      "afterGC": {
+        "atSec": 48.08,
+        "workerActive": false,
+        "totalMiB": 299.79,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 93.16,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 59.45,
+        "pageWorkingSetMiB": 101.13,
+        "pageJSHeapMiB": 0.53,
+        "dom": {
+          "documents": 1,
+          "nodes": 17410,
+          "jsEventListeners": 4
+        },
+        "processBreakdown": {
+          "tracing.mojom.TracingService": 8.18,
+          "storage.mojom.StorageService": 7.23,
+          "network.mojom.NetworkService": 10.84,
+          "renderer": 93.16,
+          "GPU": 123.78,
+          "browser": 56.6
+        }
+      },
+      "errors": [],
+      "requests": []
+    },
+    {
+      "variant": "previous",
+      "round": 3,
+      "active": {
+        "atSec": 6.52,
+        "workerActive": true,
+        "totalMiB": 585.63,
+        "processCount": 17,
+        "renderers": 11,
+        "renderAllMiB": 327.09,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 100.75,
+        "pageWorkingSetMiB": 152.16,
+        "pageJSHeapMiB": 2.73,
+        "dom": {
+          "documents": 4,
+          "nodes": 18345,
+          "jsEventListeners": 146
+        },
+        "processBreakdown": {
+          "GPU": 163.74,
+          "network.mojom.NetworkService": 10.94,
+          "renderer": 327.09,
+          "storage.mojom.StorageService": 7.2,
+          "entity_extraction_service.mojom.Extractor": 7.83,
+          "browser": 60.43,
+          "tracing.mojom.TracingService": 8.39
+        }
+      },
+      "idleCpu": {
+        "elapsedMs": 40480,
+        "cpuMs": 651.02,
+        "pctOfMachine": 0.08
+      },
+      "idle": {
+        "atSec": 47.47,
+        "workerActive": false,
+        "totalMiB": 333.75,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 124.21,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.77,
+        "pageWorkingSetMiB": 141.29,
+        "pageJSHeapMiB": 2.04,
+        "dom": {
+          "documents": 1,
+          "nodes": 17905,
+          "jsEventListeners": 141
+        },
+        "processBreakdown": {
+          "GPU": 124.67,
+          "network.mojom.NetworkService": 10.9,
+          "renderer": 124.21,
+          "storage.mojom.StorageService": 7.24,
+          "browser": 58.4,
+          "tracing.mojom.TracingService": 8.33
+        }
+      },
+      "afterGC": {
+        "atSec": 48.1,
+        "workerActive": false,
+        "totalMiB": 333.89,
+        "processCount": 8,
+        "renderers": 3,
+        "renderAllMiB": 124.34,
+        "pagePidCount": 1,
+        "pagePrivateMiB": 87.9,
+        "pageWorkingSetMiB": 141.44,
+        "pageJSHeapMiB": 2.02,
+        "dom": {
+          "documents": 1,
+          "nodes": 17905,
+          "jsEventListeners": 141
+        },
+        "processBreakdown": {
+          "GPU": 124.67,
+          "network.mojom.NetworkService": 10.9,
+          "renderer": 124.34,
+          "storage.mojom.StorageService": 7.24,
+          "browser": 58.4,
+          "tracing.mojom.TracingService": 8.33
+        }
+      },
+      "woken": true,
+      "errors": [],
+      "requests": []
+    }
+  ],
+  "browser": "Edg/159.0.4402.55",
+  "previousHash": "b15ebf4a8f8d935b87145e87262896780a12c24c52f91e8e6f06e0855f2ce5fa"
+}

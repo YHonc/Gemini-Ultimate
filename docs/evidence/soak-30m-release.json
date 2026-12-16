@@ -1,0 +1,1435 @@
+{
+  "started": "2026-12-16T04:44:41.479Z",
+  "build": {
+    "capture.js": "eb2298f19b69ca4793490b8a987029277a8db352f358a0b51e8310b9bc853f46",
+    "content.js": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+    "locale-en.js": "3af659e053914876dea6375b4cd3bae7de03e03a54887707c7e6ab1e57ef53ce",
+    "locale-zh-TW.js": "da117bf2a0b410933debba17a89783a493cda32aff6455f011432da964c35be7",
+    "manifest.json": "4da2b0e6dce074945c810d76f0a411e004423da4e5f5929b6aaef529ee2fb2f5",
+    "panel.js": "70e63fbc9a52309bada627e33408e412eb36626a9621be55e01bfbd7adb5d04f",
+    "popup.html": "3d1eb60e4763f6574e0af15263be71fe69beae3bd8498e2e3c70efe873b3b402",
+    "popup.js": "c3ac89bc7f2da2d195d69d7ee9d428887c03e05943b4cc90bc79b86068afe201",
+    "preview.html": "786270cd04f96c7aa71f7607c447effd73bd0f6979ca91aab4e928f59b970188",
+    "preview.js": "e450f987c174072a46b95b2130a85d24415d2e01b38fc8e2ac8fd1f6e73c99c2",
+    "settings.html": "d120702ad71050c4de25f9e729c09458bbc45c3971f279a1f119ca91fcbbfece",
+    "settings.js": "a5d8618fee92b695426f3e0edf61ef71dbfb9e3cb5edd8d3dd338dab04f621f6",
+    "worker.js": "bb6b7e3df4c54b2b00ce52456ffc7d93150fcf28ac843c2d7e1fb485be412aec",
+    "icon/128.png": "1f6e0238f00edabecc7772bb78b83e1005bd737c58c15ff9f128999a0d79aeab",
+    "icon/16.png": "b397093ce540b08052eae9200ed49201d638460a14ed3c027892249cf58c32af",
+    "icon/32.png": "364667cedbc9749f23709bdad5d70bb29fe7d7b9db050321ba4c1a8ebcf03a1a",
+    "icon/48.png": "7d9d385e66a2626860f84aebf96d10c9c0fded71967f6c29d4b8a38f11bf70ec"
+  },
+  "cycles": 600,
+  "pace": 3000,
+  "reading": false,
+  "progressChecks": 0,
+  "searchChecks": [
+    {
+      "cycle": 4,
+      "ms": 238,
+      "matched": 4,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 8,
+      "ms": 240,
+      "matched": 7,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 12,
+      "ms": 185,
+      "matched": 11,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 16,
+      "ms": 282,
+      "matched": 11,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 20,
+      "ms": 246,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 24,
+      "ms": 187,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 28,
+      "ms": 274,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 32,
+      "ms": 300,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 36,
+      "ms": 203,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 40,
+      "ms": 236,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 44,
+      "ms": 185,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 48,
+      "ms": 281,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 52,
+      "ms": 257,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 56,
+      "ms": 200,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 60,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 64,
+      "ms": 324,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 68,
+      "ms": 183,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 72,
+      "ms": 254,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 76,
+      "ms": 224,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 80,
+      "ms": 169,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 84,
+      "ms": 264,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 88,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 92,
+      "ms": 299,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 96,
+      "ms": 197,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 100,
+      "ms": 174,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 104,
+      "ms": 283,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 108,
+      "ms": 247,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 112,
+      "ms": 229,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 116,
+      "ms": 175,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 120,
+      "ms": 231,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 124,
+      "ms": 182,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 128,
+      "ms": 230,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 132,
+      "ms": 238,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 136,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 140,
+      "ms": 224,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 144,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 148,
+      "ms": 207,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 152,
+      "ms": 238,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 156,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 160,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 164,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 168,
+      "ms": 262,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 172,
+      "ms": 222,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 176,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 180,
+      "ms": 241,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 184,
+      "ms": 247,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 188,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 192,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 196,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 200,
+      "ms": 228,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 204,
+      "ms": 192,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 208,
+      "ms": 229,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 212,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 216,
+      "ms": 222,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 220,
+      "ms": 218,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 224,
+      "ms": 231,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 228,
+      "ms": 196,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 232,
+      "ms": 221,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 236,
+      "ms": 196,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 240,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 244,
+      "ms": 241,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 248,
+      "ms": 241,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 252,
+      "ms": 239,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 256,
+      "ms": 234,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 260,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 264,
+      "ms": 236,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 268,
+      "ms": 237,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 272,
+      "ms": 223,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 276,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 280,
+      "ms": 230,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 284,
+      "ms": 251,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 288,
+      "ms": 237,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 292,
+      "ms": 168,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 296,
+      "ms": 237,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 300,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 304,
+      "ms": 225,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 308,
+      "ms": 258,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 312,
+      "ms": 258,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 316,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 320,
+      "ms": 173,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 324,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 328,
+      "ms": 217,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 332,
+      "ms": 305,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 336,
+      "ms": 170,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 340,
+      "ms": 249,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 344,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 348,
+      "ms": 162,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 352,
+      "ms": 262,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 356,
+      "ms": 248,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 360,
+      "ms": 256,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 364,
+      "ms": 251,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 368,
+      "ms": 246,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 372,
+      "ms": 245,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 376,
+      "ms": 241,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 380,
+      "ms": 233,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 384,
+      "ms": 208,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 388,
+      "ms": 233,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 392,
+      "ms": 239,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 396,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 400,
+      "ms": 171,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 404,
+      "ms": 246,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 408,
+      "ms": 191,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 412,
+      "ms": 237,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 416,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 420,
+      "ms": 247,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 424,
+      "ms": 231,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 428,
+      "ms": 217,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 432,
+      "ms": 164,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 436,
+      "ms": 188,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 440,
+      "ms": 224,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 444,
+      "ms": 195,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 448,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 452,
+      "ms": 235,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 456,
+      "ms": 227,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 460,
+      "ms": 246,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 464,
+      "ms": 215,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 468,
+      "ms": 229,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 472,
+      "ms": 304,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 476,
+      "ms": 258,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 480,
+      "ms": 235,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 484,
+      "ms": 230,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 488,
+      "ms": 244,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 492,
+      "ms": 207,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 496,
+      "ms": 233,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 500,
+      "ms": 274,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 504,
+      "ms": 282,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 508,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 512,
+      "ms": 223,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 516,
+      "ms": 247,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 520,
+      "ms": 225,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 524,
+      "ms": 243,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 528,
+      "ms": 233,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 532,
+      "ms": 246,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 536,
+      "ms": 252,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 540,
+      "ms": 226,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 544,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 548,
+      "ms": 224,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 552,
+      "ms": 250,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 556,
+      "ms": 223,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 560,
+      "ms": 227,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 564,
+      "ms": 224,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 568,
+      "ms": 242,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 572,
+      "ms": 267,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 576,
+      "ms": 233,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 580,
+      "ms": 240,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 584,
+      "ms": 255,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 588,
+      "ms": 232,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 592,
+      "ms": 245,
+      "matched": 12,
+      "phrase": "关键问题"
+    },
+    {
+      "cycle": 596,
+      "ms": 247,
+      "matched": 12,
+      "phrase": "平面上的距离"
+    },
+    {
+      "cycle": 600,
+      "ms": 222,
+      "matched": 12,
+      "phrase": "关键问题"
+    }
+  ],
+  "sampleEvery": 60,
+  "hash": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "stats": [
+    {
+      "cycle": 0,
+      "seconds": 0.209,
+      "heapMiB": 2.243,
+      "secondMiB": 1.695,
+      "documents": 1,
+      "nodes": 1277,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 705,
+      "work": {
+        "total": 60,
+        "indexed": 1,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 36
+      }
+    },
+    {
+      "cycle": 60,
+      "seconds": 180.905,
+      "heapMiB": 3.359,
+      "secondMiB": 2.284,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 120,
+      "seconds": 361.644,
+      "heapMiB": 3.894,
+      "secondMiB": 2.481,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 180,
+      "seconds": 542.837,
+      "heapMiB": 3.616,
+      "secondMiB": 2.535,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 240,
+      "seconds": 723.464,
+      "heapMiB": 4.039,
+      "secondMiB": 2.681,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 300,
+      "seconds": 904.118,
+      "heapMiB": 3.735,
+      "secondMiB": 2.682,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 360,
+      "seconds": 1085.42,
+      "heapMiB": 4.217,
+      "secondMiB": 2.723,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 420,
+      "seconds": 1266.135,
+      "heapMiB": 3.802,
+      "secondMiB": 2.733,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 480,
+      "seconds": 1446.823,
+      "heapMiB": 4.213,
+      "secondMiB": 2.747,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 540,
+      "seconds": 1627.469,
+      "heapMiB": 3.893,
+      "secondMiB": 2.767,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    },
+    {
+      "cycle": 600,
+      "seconds": 1808.164,
+      "heapMiB": 4.318,
+      "secondMiB": 2.77,
+      "documents": 1,
+      "nodes": 1316,
+      "jsEventListeners": 198,
+      "errors": 0,
+      "warnings": 0,
+      "panels": 1,
+      "mounts": 1,
+      "domSize": 706,
+      "work": {
+        "total": 60,
+        "indexed": 12,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 432
+      }
+    }
+  ],
+  "epochs": [
+    {
+      "cycle": 24,
+      "ok": true
+    },
+    {
+      "cycle": 48,
+      "ok": true
+    },
+    {
+      "cycle": 72,
+      "ok": true
+    },
+    {
+      "cycle": 96,
+      "ok": true
+    },
+    {
+      "cycle": 120,
+      "ok": true
+    },
+    {
+      "cycle": 144,
+      "ok": true
+    },
+    {
+      "cycle": 168,
+      "ok": true
+    },
+    {
+      "cycle": 192,
+      "ok": true
+    },
+    {
+      "cycle": 216,
+      "ok": true
+    },
+    {
+      "cycle": 240,
+      "ok": true
+    },
+    {
+      "cycle": 264,
+      "ok": true
+    },
+    {
+      "cycle": 288,
+      "ok": true
+    },
+    {
+      "cycle": 312,
+      "ok": true
+    },
+    {
+      "cycle": 336,
+      "ok": true
+    },
+    {
+      "cycle": 360,
+      "ok": true
+    },
+    {
+      "cycle": 384,
+      "ok": true
+    },
+    {
+      "cycle": 408,
+      "ok": true
+    },
+    {
+      "cycle": 432,
+      "ok": true
+    },
+    {
+      "cycle": 456,
+      "ok": true
+    },
+    {
+      "cycle": 480,
+      "ok": true
+    },
+    {
+      "cycle": 504,
+      "ok": true
+    },
+    {
+      "cycle": 528,
+      "ok": true
+    },
+    {
+      "cycle": 552,
+      "ok": true
+    },
+    {
+      "cycle": 576,
+      "ok": true
+    },
+    {
+      "cycle": 600,
+      "ok": true
+    }
+  ],
+  "retained": [
+    {
+      "cycle": 120,
+      "totals": {
+        "synthetic": 0,
+        "native": 4515788,
+        "string": 199276,
+        "object shape": 267556,
+        "code": 2151424,
+        "array": 214108,
+        "number": 1416,
+        "symbol": 144,
+        "object": 78084,
+        "closure": 131056,
+        "concatenated string": 5280,
+        "regexp": 1320,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 766,
+        "Array": 253,
+        "EventTarget": 3,
+        "HTMLDocument": 3,
+        "Set": 43,
+        "AbortController": 34,
+        "HTMLDivElement": 75,
+        "HTMLSpanElement": 70,
+        "CSSStyleSheet": 29,
+        "Map": 19,
+        "ShadowRoot": 21,
+        "WeakMap": 9,
+        "HTMLButtonElement": 13,
+        "AbortSignal": 23,
+        "IntersectionObserver": 6,
+        "MutationObserver": 6,
+        "WeakSet": 7,
+        "Promise": 6,
+        "ResizeObserver": 9,
+        "EventListener": 209,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    },
+    {
+      "cycle": 300,
+      "totals": {
+        "synthetic": 0,
+        "native": 4902274,
+        "string": 199396,
+        "object shape": 267524,
+        "code": 2366644,
+        "array": 214108,
+        "number": 1416,
+        "symbol": 144,
+        "object": 77752,
+        "closure": 131056,
+        "concatenated string": 5260,
+        "regexp": 1320,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 773,
+        "Array": 253,
+        "Set": 43,
+        "Promise": 6,
+        "WeakSet": 7,
+        "WeakMap": 9,
+        "Map": 19,
+        "HTMLDivElement": 74,
+        "HTMLButtonElement": 7,
+        "EventTarget": 3,
+        "HTMLSpanElement": 70,
+        "HTMLDocument": 3,
+        "CSSStyleSheet": 29,
+        "AbortController": 34,
+        "MutationObserver": 6,
+        "ShadowRoot": 21,
+        "AbortSignal": 18,
+        "ResizeObserver": 9,
+        "IntersectionObserver": 6,
+        "EventListener": 209,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    },
+    {
+      "cycle": 600,
+      "totals": {
+        "synthetic": 0,
+        "native": 5361023,
+        "string": 197936,
+        "object shape": 267404,
+        "code": 2529748,
+        "array": 214108,
+        "number": 1428,
+        "symbol": 144,
+        "object": 78216,
+        "closure": 131056,
+        "concatenated string": 5260,
+        "regexp": 1320,
+        "sliced string": 700
+      },
+      "tracked": {
+        "Object": 773,
+        "Array": 253,
+        "HTMLDivElement": 75,
+        "HTMLButtonElement": 13,
+        "HTMLDocument": 3,
+        "CSSStyleSheet": 29,
+        "Promise": 6,
+        "Set": 43,
+        "AbortController": 34,
+        "MutationObserver": 6,
+        "WeakMap": 9,
+        "Map": 19,
+        "WeakSet": 7,
+        "ShadowRoot": 21,
+        "EventTarget": 3,
+        "HTMLSpanElement": 70,
+        "AbortSignal": 23,
+        "ResizeObserver": 9,
+        "IntersectionObserver": 6,
+        "EventListener": 209,
+        "Range": 2
+      },
+      "detachedNodes": 0
+    }
+  ],
+  "browser": "Edg/159.0.4402.55",
+  "durationSeconds": 1808.718,
+  "driftMiB": 0.236,
+  "listenerDiff": 0,
+  "domDiff": 0,
+  "errors": [],
+  "logs": [],
+  "requests": [],
+  "ended": "2026-12-16T05:14:53.342Z"
+}

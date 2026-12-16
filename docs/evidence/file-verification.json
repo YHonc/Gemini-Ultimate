@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-16T04:23:01.696Z",
+  "files": [
+    {
+      "name": "sample-md.md",
+      "bytes": 2243,
+      "sha256": "df8cfbe1c9a780a52d8f8322535eb6840e59392aab2be993328d3ef640825900"
+    },
+    {
+      "name": "sample-html.html",
+      "bytes": 10634,
+      "sha256": "92a0a2cb4fadf437f06f243714e41aeb9dfd71047d109ce15a8ebe9f25de1e1c"
+    },
+    {
+      "name": "sample-txt.txt",
+      "bytes": 1930,
+      "sha256": "830864e8c8598dee0934ae93c910c5a0d36e4a1c67de292f343dbe3db0edf572"
+    },
+    {
+      "name": "sample-json.json",
+      "bytes": 9779,
+      "sha256": "c23b78f6d36aa1cecc6d21695774f4bdbd460d79cd891ec78c7cb56fa75fa3ea"
+    },
+    {
+      "name": "sample-csv.csv",
+      "bytes": 2716,
+      "sha256": "abcb388dd7bfcc427c0fbbe1146bebbbf0b94376e6245d9dcf18a43de036cb7f"
+    },
+    {
+      "name": "sample-docx.docx",
+      "bytes": 17680,
+      "sha256": "4ac6694a37ee50a86a00f804de283e4e2739acec3bd4d652b675ef788560a098"
+    },
+    {
+      "name": "sample-pdf.pdf",
+      "bytes": 211073,
+      "sha256": "b140f26d44df2fbcaa9db1ccff7a136591741baf12452b8d1480e934cd3a6d4b"
+    },
+    {
+      "name": "sample-filtered.json",
+      "bytes": 6367,
+      "sha256": "db959ac31b2b800857407e57471d4e740deaec9c30fe7230172bf8118dcb6326"
+    },
+    {
+      "name": "sample-zip.zip",
+      "bytes": 3673,
+      "sha256": "515694329287dd6dcae8862d1cc618e5716c20fb968b6b10dc9921eb6769991b"
+    }
+  ],
+  "checks": [
+    "offline HTML with MathML & inline image",
+    "filters remove user, code, images, models, time and links",
+    "two valid chats + seven titles missing, explicit skip confirmation",
+    "selected histories"
+  ],
+  "browser": "Edg/159.0.4402.55"
+}

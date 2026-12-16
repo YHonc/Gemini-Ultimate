@@ -1,0 +1,465 @@
+{
+  "time": "2026-12-16T04:13:26.942Z",
+  "build": {
+    "capture.js": "eb2298f19b69ca4793490b8a987029277a8db352f358a0b51e8310b9bc853f46",
+    "content.js": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+    "locale-en.js": "3af659e053914876dea6375b4cd3bae7de03e03a54887707c7e6ab1e57ef53ce",
+    "locale-zh-TW.js": "da117bf2a0b410933debba17a89783a493cda32aff6455f011432da964c35be7",
+    "manifest.json": "4da2b0e6dce074945c810d76f0a411e004423da4e5f5929b6aaef529ee2fb2f5",
+    "panel.js": "70e63fbc9a52309bada627e33408e412eb36626a9621be55e01bfbd7adb5d04f",
+    "popup.html": "3d1eb60e4763f6574e0af15263be71fe69beae3bd8498e2e3c70efe873b3b402",
+    "popup.js": "c3ac89bc7f2da2d195d69d7ee9d428887c03e05943b4cc90bc79b86068afe201",
+    "preview.html": "786270cd04f96c7aa71f7607c447effd73bd0f6979ca91aab4e928f59b970188",
+    "preview.js": "e450f987c174072a46b95b2130a85d24415d2e01b38fc8e2ac8fd1f6e73c99c2",
+    "settings.html": "d120702ad71050c4de25f9e729c09458bbc45c3971f279a1f119ca91fcbbfece",
+    "settings.js": "a5d8618fee92b695426f3e0edf61ef71dbfb9e3cb5edd8d3dd338dab04f621f6",
+    "worker.js": "bb6b7e3df4c54b2b00ce52456ffc7d93150fcf28ac843c2d7e1fb485be412aec",
+    "icon/128.png": "1f6e0238f00edabecc7772bb78b83e1005bd737c58c15ff9f128999a0d79aeab",
+    "icon/16.png": "b397093ce540b08052eae9200ed49201d638460a14ed3c027892249cf58c32af",
+    "icon/32.png": "364667cedbc9749f23709bdad5d70bb29fe7d7b9db050321ba4c1a8ebcf03a1a",
+    "icon/48.png": "7d9d385e66a2626860f84aebf96d10c9c0fded71967f6c29d4b8a38f11bf70ec"
+  },
+  "sha256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "results": [
+    {
+      "name": "isolation",
+      "details": {
+        "total": 9,
+        "indexed": 1,
+        "tags": [],
+        "models": [
+          "本地测试模型"
+        ],
+        "attachments": [],
+        "messages": 8
+      },
+      "pass": true,
+      "ms": 5189
+    },
+    {
+      "name": "folders",
+      "details": {
+        "created": 2,
+        "renamed": true,
+        "moved": 2,
+        "drag": true,
+        "rules": 1
+      },
+      "pass": true,
+      "ms": 6098
+    },
+    {
+      "name": "search",
+      "details": {
+        "terms": 7,
+        "kindFilters": 6,
+        "position": 479
+      },
+      "pass": true,
+      "ms": 5438
+    },
+    {
+      "name": "modelQuota",
+      "details": {
+        "choices": 3,
+        "officialPanel": true,
+        "manual": true,
+        "restore": true
+      },
+      "pass": true,
+      "ms": 10262
+    },
+    {
+      "name": "nativeUsagePage",
+      "details": {
+        "standalone": true,
+        "changed": true,
+        "twoWindows": true,
+        "scoped": true
+      },
+      "pass": true,
+      "ms": 5544
+    },
+    {
+      "name": "modelLevels",
+      "details": {
+        "twoStage": true,
+        "custom": true,
+        "disabled": true,
+        "autoManaged": true,
+        "locked": true
+      },
+      "pass": true,
+      "ms": 5479
+    },
+    {
+      "name": "usageWindows",
+      "details": {
+        "current": 85,
+        "weekly": 63,
+        "ambiguousIgnored": true,
+        "exhausted": true,
+        "english": true
+      },
+      "pass": true,
+      "ms": 5847
+    },
+    {
+      "name": "usageEntry",
+      "details": {
+        "settingsEntry": true,
+        "visibleTextOnly": true,
+        "placementModes": 5
+      },
+      "pass": true,
+      "ms": 9380
+    },
+    {
+      "name": "quotaHistory",
+      "details": {
+        "observations": 3,
+        "duplicateCount": 0,
+        "estimatesExcluded": true,
+        "isolatedFeature": true,
+        "cleared": true
+      },
+      "pass": true,
+      "ms": 11110
+    },
+    {
+      "name": "promptDraft",
+      "details": {
+        "events": 1,
+        "draftRestored": true,
+        "stream": true
+      },
+      "pass": true,
+      "ms": 12548
+    },
+    {
+      "name": "fastNavigation",
+      "details": {
+        "drafts": 2,
+        "progress": 0.46030534351145036,
+        "restoredRatio": 0.46030534351145036,
+        "afterToggle": 0.6801526717557251,
+        "unsent": true
+      },
+      "pass": true,
+      "ms": 8625
+    },
+    {
+      "name": "temporaryPreview",
+      "details": {
+        "previewRetained": true,
+        "orphanSpaces": 0,
+        "unrelatedMessages": 8
+      },
+      "pass": true,
+      "ms": 9370
+    },
+    {
+      "name": "messageTime",
+      "details": {
+        "offByDefault": true,
+        "hostTime": true,
+        "citedDateIgnored": true
+      },
+      "pass": true,
+      "ms": 6592
+    },
+    {
+      "name": "clipboard",
+      "details": {
+        "mimePayloads": 6,
+        "textLength": 56,
+        "osClipboard": "untouched"
+      },
+      "pass": true,
+      "ms": 6792
+    },
+    {
+      "name": "quickPrompts",
+      "details": {
+        "tag": true,
+        "keyboard": true,
+        "variable": true,
+        "cancel": true,
+        "unsent": true
+      },
+      "pass": true,
+      "ms": 6280
+    },
+    {
+      "name": "selection",
+      "details": {
+        "md": true,
+        "quote": true,
+        "bookmarks": 1
+      },
+      "pass": true,
+      "ms": 5399
+    },
+    {
+      "name": "assets",
+      "details": {
+        "assets": 5,
+        "formula": true,
+        "preview": true,
+        "copyCode": true,
+        "syntaxPreservedDOM": true
+      },
+      "pass": true,
+      "ms": 6681
+    },
+    {
+      "name": "routing",
+      "details": {
+        "original": 8,
+        "switched": 4,
+        "merged": 6
+      },
+      "pass": true,
+      "ms": 11384
+    },
+    {
+      "name": "accountTabs",
+      "details": {
+        "isolated": true,
+        "concurrentEdits": 2,
+        "configSync": true
+      },
+      "pass": true,
+      "ms": 10254
+    },
+    {
+      "name": "backup",
+      "details": {
+        "messages": 8,
+        "rollback": true,
+        "rejected": [
+          "circular folders",
+          "duplicate messages",
+          "missing body"
+        ]
+      },
+      "pass": true,
+      "ms": 3954
+    },
+    {
+      "name": "turnInfo",
+      "details": {
+        "clock": true,
+        "qualifiedDuration": true,
+        "estimatedAndReported": true,
+        "summary": true,
+        "nativeThoughts": true,
+        "indexUnchanged": true
+      },
+      "pass": true,
+      "ms": 5914
+    },
+    {
+      "name": "observedTiming",
+      "details": {
+        "clockPersisted": true,
+        "stream": true,
+        "metadataOnly": true,
+        "changedAnswerRejected": true,
+        "erased": true
+      },
+      "pass": true,
+      "ms": 6853
+    },
+    {
+      "name": "pageDisplay",
+      "details": {
+        "scoped": true,
+        "restore": true,
+        "hiddenMenu": true,
+        "cancelDelete": true
+      },
+      "pass": true,
+      "ms": 5062
+    },
+    {
+      "name": "firstLoad",
+      "details": {
+        "localExcerpt": 2,
+        "emptyHost": true,
+        "foreignExcerpt": 0,
+        "delayedNavigation": true
+      },
+      "pass": true,
+      "ms": 7159
+    },
+    {
+      "name": "workbenchScroll",
+      "details": {
+        "before": 1281,
+        "after": 1281,
+        "returned": 1281
+      },
+      "pass": true,
+      "ms": 9424
+    },
+    {
+      "name": "preferences",
+      "details": {
+        "themes": 7,
+        "settingsPages": 8,
+        "widths": [
+          1440,
+          375
+        ],
+        "hotkey": "Alt+J",
+        "preset": true
+      },
+      "pass": true,
+      "ms": 11669
+    },
+    {
+      "name": "lightPreset",
+      "details": {
+        "lightFeatures": 9,
+        "restoreAfterReload": true,
+        "unchangedMessages": 8
+      },
+      "pass": true,
+      "ms": 4627
+    },
+    {
+      "name": "compatibility",
+      "details": {
+        "offlineSearch": true,
+        "alternativeDom": true,
+        "notice": ""
+      },
+      "pass": true,
+      "ms": 9265
+    },
+    {
+      "name": "instantPreference",
+      "details": {
+        "immediate": true,
+        "aliases": 1,
+        "stored": true
+      },
+      "pass": true,
+      "ms": 4187
+    },
+    {
+      "name": "firstTurnHandoff",
+      "details": {
+        "delayedUrl": true,
+        "replacedNodes": true,
+        "completedMs": 517,
+        "otherRouteClean": true
+      },
+      "pass": true,
+      "ms": 8552
+    },
+    {
+      "name": "mathQuote",
+      "details": {
+        "completeFormula": true,
+        "occurrences": 1,
+        "oneLine": true
+      },
+      "pass": true,
+      "ms": 11251
+    },
+    {
+      "name": "nonChatRoutes",
+      "details": {
+        "notebooks": true,
+        "library": true,
+        "back": true,
+        "noCardIndex": true
+      },
+      "pass": true,
+      "ms": 5796
+    },
+    {
+      "name": "safeThoughts",
+      "details": {
+        "ambiguousShareIgnored": true,
+        "secondClickAvoided": true,
+        "unavailableRemoved": true,
+        "listenOnly": true,
+        "branchCancelled": true,
+        "shareHits": 0
+      },
+      "pass": true,
+      "ms": 10217
+    },
+    {
+      "name": "editAndMerge",
+      "details": {
+        "editPreserved": true,
+        "composerIsolated": true,
+        "notIndexed": true,
+        "infoRestored": true,
+        "changeable": true,
+        "fit": {
+          "right": 1244,
+          "edit": 1248,
+          "overlap": false
+        }
+      },
+      "pass": true,
+      "ms": 10518
+    },
+    {
+      "name": "oneSelection",
+      "details": {
+        "lateTooltipHidden": true,
+        "otherUntouched": true,
+        "restored": true,
+        "quoted": true
+      },
+      "pass": true,
+      "ms": 4409
+    },
+    {
+      "name": "nativeMenus",
+      "details": {
+        "navShortcut": true,
+        "railOrder": true,
+        "unknownVisible": true,
+        "usageVisible": true,
+        "collapsed": 5,
+        "expanded": 9,
+        "restored": true
+      },
+      "pass": true,
+      "ms": 10000
+    },
+    {
+      "name": "accountSearch",
+      "details": {
+        "localByDefault": true,
+        "explicitNativeSearch": true,
+        "repeat": true,
+        "composerUnchanged": true,
+        "missingFieldSafe": true,
+        "sent": 0
+      },
+      "pass": true,
+      "ms": 8273
+    },
+    {
+      "name": "titleScan",
+      "details": {
+        "additional": 3,
+        "restored": 48,
+        "noBodyFetch": true,
+        "stop": true,
+        "duplicates": 0
+      },
+      "pass": true,
+      "ms": 11530
+    }
+  ],
+  "edge": "Edg/159.0.4402.55"
+}

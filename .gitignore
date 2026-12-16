@@ -1,0 +1,15 @@
+node_modules/
+.work/
+test-results/
+*.log
+*.pem
+*.crx
+release/
+.env
+.env.*
+*.key
+*.pfx
+*.p12
+*.local
+.DS_Store
+Thumbs.db

@@ -1,0 +1,152 @@
+{
+  "created": "2026-12-16T05:14:55.697Z",
+  "sha256": "9f635ecccf61868ee2ac861f38958c8f5c5068b8d2dbd10af6d744f7fd1c0cc6",
+  "cases": [
+    {
+      "browser": "Edg/159.0.4402.55",
+      "turns": 320,
+      "heavy": true,
+      "before": {
+        "height": 353990,
+        "users": 320,
+        "answers": 320,
+        "metadata": 2,
+        "visibleRows": 2,
+        "visibleInfo": 2,
+        "blank": false,
+        "math": 640,
+        "tables": 320,
+        "code": 320,
+        "characters": 239331,
+        "position": 0
+      },
+      "samples": [
+        {
+          "fps": 158.9,
+          "p95": 8,
+          "rangeDelta": 0,
+          "visible": 3,
+          "mounted": 3,
+          "position": 0.92
+        },
+        {
+          "fps": 114.9,
+          "p95": 16.8,
+          "rangeDelta": 0,
+          "visible": 1,
+          "mounted": 1,
+          "position": 0.37
+        },
+        {
+          "fps": 161.26,
+          "p95": 10.9,
+          "rangeDelta": 0,
+          "visible": 1,
+          "mounted": 1,
+          "position": 1
+        },
+        {
+          "fps": 180.07,
+          "p95": 5.7,
+          "rangeDelta": 0,
+          "visible": 3,
+          "mounted": 3,
+          "position": 0.13
+        },
+        {
+          "fps": 161.17,
+          "p95": 8,
+          "rangeDelta": 0,
+          "visible": 1,
+          "mounted": 1,
+          "position": 0.63
+        },
+        {
+          "fps": 174.27,
+          "p95": 5.8,
+          "rangeDelta": 0,
+          "visible": 2,
+          "mounted": 2,
+          "position": 0
+        }
+      ],
+      "restored": true,
+      "errors": [],
+      "logs": [],
+      "requests": []
+    },
+    {
+      "browser": "Edg/159.0.4402.55",
+      "turns": 1000,
+      "heavy": false,
+      "before": {
+        "height": 471307,
+        "users": 1000,
+        "answers": 1000,
+        "metadata": 4,
+        "visibleRows": 4,
+        "visibleInfo": 4,
+        "blank": false,
+        "math": 334,
+        "tables": 167,
+        "code": 167,
+        "characters": 120198,
+        "position": 0
+      },
+      "samples": [
+        {
+          "fps": 154.36,
+          "p95": 11.1,
+          "rangeDelta": 0,
+          "visible": 5,
+          "mounted": 5,
+          "position": 0.92
+        },
+        {
+          "fps": 171.53,
+          "p95": 5.8,
+          "rangeDelta": 0,
+          "visible": 3,
+          "mounted": 3,
+          "position": 0.37
+        },
+        {
+          "fps": 166.16,
+          "p95": 11.1,
+          "rangeDelta": 0,
+          "visible": 3,
+          "mounted": 3,
+          "position": 1
+        },
+        {
+          "fps": 142.11,
+          "p95": 11.2,
+          "rangeDelta": 0,
+          "visible": 5,
+          "mounted": 5,
+          "position": 0.13
+        },
+        {
+          "fps": 148,
+          "p95": 11.4,
+          "rangeDelta": 0,
+          "visible": 4,
+          "mounted": 4,
+          "position": 0.63
+        },
+        {
+          "fps": 142.1,
+          "p95": 11.3,
+          "rangeDelta": 0,
+          "visible": 4,
+          "mounted": 4,
+          "position": 0
+        }
+      ],
+      "restored": true,
+      "errors": [],
+      "logs": [],
+      "requests": []
+    }
+  ]
+}
