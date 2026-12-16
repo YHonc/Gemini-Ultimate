@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/YHonc/Gemini-Ultimate/releases/download/v1.2.0/Gemini-Ultimate-1.2.0-Edge.zip"><strong>↓ 下载安装包 v1.2.0</strong></a>　·　
-  <a href="#安装">安装步骤</a>　·　
+  <a href="#安装">安装步骤</a><br>
   <a href="docs/使用手册.md">使用手册</a>　·　
   <a href="https://github.com/YHonc/Gemini-Ultimate/issues">反馈问题</a>　·　
   <a href="README.en.md">English</a>
@@ -17,9 +17,9 @@
 
 ![浅色工作台。左边按文件夹整理对话，中间悬停复制 Python 代码，右边按提问跳转。](docs/assets/zh-workspace.png)
 
-## 还记得那句话，却忘了在哪次对话里？
+## 忘了聊天标题，怎么找回回答？
 
-你只记得问过「重复元素」，不记得标题，更不知道它在第几轮。按 <kbd>Alt</kbd> + <kbd>K</kbd>，输入这四个字，点击高亮结果，就能回到当时的提问和代码。
+你只记得问过「重复元素」，不知道它在哪一轮。按 <kbd>Alt+K</kbd>，输入这四个字，点击高亮结果，就能回到当时的提问和代码。
 
 我们把这个问题放进了一段 **1,000 轮、2,000 条消息** 的示例对话。下面是扩展在 Edge 里找到第 **847** 轮后的画面。你也可以[复现这次查找](tests/showcase.mjs)。
 
@@ -72,7 +72,7 @@
 
 1. [下载扩展 ZIP](https://github.com/YHonc/Gemini-Ultimate/releases/download/v1.2.0/Gemini-Ultimate-1.2.0-Edge.zip)，解压到准备长期保留的文件夹。**Edge 和 Chrome 使用同一个包**。
 2. 在地址栏打开 `edge://extensions` 或 `chrome://extensions`，开启 **开发人员模式**。
-3. 点击 **加载解压缩的扩展**，选择直接包含 `manifest.json` 的文件夹。如果下载的是整个源码仓库，选择其中的 [`dist/`](dist/)。
+3. 点击 **加载解压缩的扩展**，选择直接包含 `manifest.json` 的文件夹。如果安装包下载不畅，也可以[下载仓库快照](https://github.com/YHonc/Gemini-Ultimate/archive/refs/tags/v1.2.0.zip)，解压后选择其中的 [`dist/`](dist/)。
 4. 打开或刷新 [Gemini](https://gemini.google.com/app)，按 <kbd>Alt</kbd> + <kbd>U</kbd> 打开工作台。
 
 **更新**　先[备份资料](docs/使用手册.md#数据与备份)，再把新版本解压到原安装目录。在扩展管理页点「重新加载」，刷新 Gemini。保留原目录有助于沿用原来的扩展身份和本机数据。

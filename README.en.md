@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/YHonc/Gemini-Ultimate/releases/download/v1.2.0/Gemini-Ultimate-1.2.0-Edge.zip"><strong>↓ Download v1.2.0</strong></a>　·　
-  <a href="#install">Install</a>　·　
+  <a href="#install">Install</a><br>
   <a href="https://github.com/YHonc/Gemini-Ultimate/releases">Releases</a>　·　
   <a href="https://github.com/YHonc/Gemini-Ultimate/issues">Issues</a>　·　
   <a href="README.md">简体中文</a>
@@ -57,7 +57,7 @@ Local search covers collected titles and indexed messages. Open a title-only cha
 
 1. [Download the extension ZIP](https://github.com/YHonc/Gemini-Ultimate/releases/download/v1.2.0/Gemini-Ultimate-1.2.0-Edge.zip) and extract it to a permanent folder. **The same build works in Edge and Chrome.**
 2. Go to `edge://extensions` or `chrome://extensions`. Turn on **Developer mode**.
-3. Select **Load unpacked**. Choose the folder that contains `manifest.json`. If you cloned the repository, select [`dist/`](dist/).
+3. Select **Load unpacked**. Choose the folder that contains `manifest.json`. You can also [download the tagged source](https://github.com/YHonc/Gemini-Ultimate/archive/refs/tags/v1.2.0.zip) and select [`dist/`](dist/) after extraction.
 4. Open or refresh [Gemini](https://gemini.google.com/app). Press <kbd>Alt</kbd> + <kbd>U</kbd> to open the workspace.
 
 To update, back up your settings and library, replace the files in the same folder, reload the extension and refresh Gemini. Changing folders can change the extension ID and leave local data behind.
