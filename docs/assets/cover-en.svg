@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 310" width="1280" height="310" role="img" aria-labelledby="title desc" lang="en">
   <title id="title">Gemini Ultimate</title>
-  <desc id="desc">Find the answer. Pick up where you left off.</desc>
+  <desc id="desc">Search and organize your Gemini chats</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#062f2e"/><stop offset=".67" stop-color="#0b4c46"/><stop offset="1" stop-color="#11695b"/></linearGradient>
     <linearGradient id="page" x1="0" y1="1" x2=".8" y2="0"><stop stop-color="#cff2df"/><stop offset=".7" stop-color="#f4fcf0"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
@@ -17,7 +17,7 @@
       <path transform="translate(58 21) scale(0.625)" d="M0-24 Q2-2 23 0 Q2 2 0 24 Q-2 2-23 0 Q-2-2 0-24" fill="#ffcf70"/>
     </g>
     <text x="172" y="132" font-family="Segoe UI,Inter,Arial,sans-serif" font-weight="700" font-size="75" letter-spacing="-3.2" fill="#f5fff9">Gemini Ultimate</text>
-    <text x="68" y="206" font-family="Segoe UI,Microsoft YaHei UI,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="29" letter-spacing="-0.5" font-weight="500" fill="#ceefe1">Find the answer. Pick up where you left off.</text>
+    <text x="68" y="206" font-family="Segoe UI,Microsoft YaHei UI,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="29" letter-spacing="-0.5" font-weight="500" fill="#ceefe1">Search and organize your Gemini chats</text>
     <g font-family="Segoe UI,Arial,sans-serif" font-size="14.25" font-weight="600" letter-spacing="2.45" fill="#89cfb9">
       <text x="70" y="264">EDGE</text><circle cx="138" cy="259" r="2.75" fill="#ffcf70"/>
       <text x="158" y="264">CHROME</text><circle cx="256" cy="259" r="2.75" fill="#ffcf70"/>
